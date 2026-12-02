@@ -1,0 +1,32 @@
+# SEO LOG (stabilitygaragedoors.com)
+
+## Baseline audit (2026-12-02, 69 html files, strict pass = 0/69)
+Gaps: no og:* tags on nearly all pages; 1 img without alt on nearly every page (likely logo/nav, find source); titles too long (blogs/service/gate-repair-*); meta descriptions too long on gate-repair-*/FL/blogs, too short on blog.html, blog-gate.html, privacy; no JSON-LD on ~45 pages (blogs, services, gate-repair-*, gallery); ~35 pages still without canonical; img width/height missing on blogs, blog.html, gallery, dfw-garage-door-repair.
+
+## Keyword targets
+garage door repair Plano TX; garage spring replacement Frisco; gate repair Dallas TX; garage door repair Orlando FL; garage door opener repair McKinney; electric gate repair Arlington TX. Main DFW competitor: garagedoorsjd.com.
+
+## Backlog (priority)
+1. canonicals on remaining ~34 pages (cities, blogs, blog.html, gallery, FL pages, privacy is noindex)
+2. og:title/description/url everywhere
+3. find the 1 img without alt per page
+4. titles/descriptions length: index, service pages, gate-repair-*, FL pages, blogs
+5. JSON-LD: service pages, gate-repair-*, blogs (Article+FAQ)
+6. img width/height on blogs/gallery
+Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbtack, Bing Places, Apple Business Connect.
+
+## Ranking tracker
+| date | query | seen? | top results |
+|---|---|---|---|
+| 2026-12-02 | garage door repair Plano TX | not in first results | angi, homeadvisor, Plano Overhead Garage Door, Precision Door |
+| 2026-12-02 | garage door repair Orlando FL | not in first results | angi, homeadvisor, OGD, a1garage, dgdoors |
+| 2026-12-02 | gate repair Dallas TX | not in first results | angi, BBB, mrhandyman |
+| 2026-12-02 | garage spring replacement Frisco TX | not in first results | homeadvisor, planooverhead, homeblue |
+(Search tool returns ~16 results, no exact positions; "not seen" does not prove absence.)
+
+## 2026-12-02 (Wed)
+- Added sitemap.xml (68 URLs, privacy-policy excluded) and robots.txt (Sitemap line).
+- Added canonical to index (/), spring-repair, opener-repair, cable-repair, off-track-repair, new-installation, maintenance, dallas, plano, frisco, mckinney, allen, arlington.
+- Fixed 18 broken links in blog-gate.html (blog-gate-gate-* -> blog-gate-*).
+- plano.html: 2 new FAQs (spring vs opener diagnosis; gate repair) + FAQPage JSON-LD, internal links to spring-repair, opener-repair, gate-repair-plano.
+- Ideas: Danny should submit sitemap in Search Console; verify GitHub Pages is live host.
