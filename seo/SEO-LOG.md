@@ -33,3 +33,20 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 
 ## 2026-12-02 (second run, same day)
 - Canonicals added to carrollton, garland, mesquite, murphy, prosper, richardson, rowlett, sachse, wylie, 5 FL pages, gallery. Remaining without canonical: blog.html + 17 blog posts (next batch), privacy-policy (noindex, skip).
+
+## 2026-12-02 (competitor-intel weekly run)
+- FAQ + FAQPage schema added to spring-repair, opener-repair, gate-repair; opener duplicate title fixed.
+- New page emergency-garage-door-repair.html (sitemap, home footer, dfw page links).
+- Titles/meta rewritten on plano, frisco, mckinney, dallas, allen, arlington.
+
+## Priority backlog from competitor intel
+1. Remaining service pages (cable-repair, off-track-repair, new-installation, maintenance, gate-installation, gate-motor-repair, electric-gate-repair, automatic-gate-opener): add 5-6 useful FAQs + FAQPage JSON-LD each (same pattern as spring-repair).
+2. Rewrite titles/meta of carrollton, garland, mesquite, murphy, prosper, richardson, rowlett, sachse, wylie to "Garage Door Repair <City>, TX | Same-Day Service | Stability".
+3. Add LocalBusiness/Service JSON-LD to city pages (areaServed, phone, hours 24/7) without ratings unless already on site.
+4. Add real local content to Arlington, Richardson, Garland (neighborhoods, common local issues e.g. heat, clay soil shifting) with local FAQs; avoid near-duplicate text.
+5. New blog: "Torsion vs extension springs: how to tell which you have" (links to spring-repair).
+6. New blog: "Garage door won't close: sensors, tracks and openers" (links to opener-repair, off-track-repair, emergency page).
+7. Internal links: add link to emergency-garage-door-repair.html from spring/cable/off-track pages and relevant blogs.
+8. Add the emergency page link to the main nav/mobile menu on all pages (one batch edit, keep design).
+9. Finish canonicals on blog.html + 17 blogs, og tags, missing image alt (from baseline).
+10. Gate niche: add FAQ to gate-repair-<city> pages for Dallas, Frisco, Plano with local specifics (HOA/community gates, sliding gates).
