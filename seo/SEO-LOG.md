@@ -30,3 +30,6 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Fixed 18 broken links in blog-gate.html (blog-gate-gate-* -> blog-gate-*).
 - plano.html: 2 new FAQs (spring vs opener diagnosis; gate repair) + FAQPage JSON-LD, internal links to spring-repair, opener-repair, gate-repair-plano.
 - Ideas: Danny should submit sitemap in Search Console; verify GitHub Pages is live host.
+
+## 2026-12-02 (second run, same day)
+- Canonicals added to carrollton, garland, mesquite, murphy, prosper, richardson, rowlett, sachse, wylie, 5 FL pages, gallery. Remaining without canonical: blog.html + 17 blog posts (next batch), privacy-policy (noindex, skip).
