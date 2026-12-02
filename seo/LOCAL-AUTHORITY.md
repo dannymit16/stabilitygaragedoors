@@ -56,4 +56,17 @@ Rules: no incentives, send to every customer (no filtering), never ask for fake/
 **Reply 1-star:** "We're sorry your experience fell short, [Name]. This isn't the standard we want. Please call (945) 360-1274 or email stabilitygaragedoors@gmail.com so we can make it right." (No details of the job in public; stay calm.)
 **Tech weekly routine:** (1) after each job, show QR code/send SMS before leaving; (2) Friday: office checks jobs vs review requests sent, sends missed ones; (3) Monday: reply to every new review within 48h; (4) monthly: count new reviews per city, aim to spread across DFW cities.
 
-### Not done this week (scheduled): GBP posts/Q&A (W2), PR/seasonal content (W3).
+### Not done this week: PR/seasonal content (W3). W2 will refresh GBP content with new seasonal posts.
+
+### 4. GBP content (W1 bonus, requested in manual first run) — paste as-is, replace [brackets]
+**Post 1 (Update, Plano):** "Garage door won't open or you heard a loud bang? That's often a broken torsion spring. Stability Garage Doors serves Plano and nearby DFW cities with spring replacement, a price before any work starts, and 24/7 emergency availability. Call (945) 360-1274 to check current same-day appointments." CTA: Call now. Photo: real spring job, file name plano-garage-door-spring-replacement.jpg
+**Post 2 (Offer, Frisco/McKinney):** "First-time customer in Frisco or McKinney? Mention this post when you call (945) 360-1274 and ask about 10% off for first-time customers (as listed on stabilitygaragedoors.com). Garage door repair, opener repair and gate repair, free estimates." CTA: Call now. (Offer wording matches site; Danny: set an end date in GBP only if he wants one.)
+**Q&A (post from a second account, answer from owner account; real questions only):**
+1. Do you offer emergency garage door repair? — Yes, we offer 24/7 emergency availability; call (945) 360-1274 to check current availability in your city.
+2. Do you give free estimates? — Yes, free estimates, and you get the exact price before work starts.
+3. Which cities do you serve? — Allen, Arlington, Carrollton, Dallas, Frisco, Garland, McKinney, Mesquite, Murphy, Plano, Prosper, Richardson, Rowlett, Sachse, Wylie in Texas; Apopka, Kissimmee, Orlando, Sanford, Winter Park in Florida.
+4. Do you repair electric gates too? — Yes, gate repair, gate openers/motors and gate installation.
+5. Are you licensed and insured? — Yes, Stability Garage Doors is licensed and insured (no license number shown on site; add only if Danny supplies it).
+**Service descriptions (<=300 chars):** Garage Door Spring Replacement: "Broken torsion or extension springs replaced, door balanced and tested. Upfront price, free estimate." | Opener Repair & Installation: "Repair of any brand and new openers, including smart Wi-Fi models." | Off-Track & Cable Repair: "Door off track or cable snapped? We safely repair and realign." | Gate Repair & Installation: "Electric gate, motor and opener repair and installation." | Maintenance: "Annual tune-up: lubricate, tighten and test."
+**Photo ideas (real jobs only, GPS-free is fine; city in file name):** before/after spring replacement (frisco-torsion-spring-replacement.jpg), new opener install (allen-garage-door-opener-install.jpg), gate motor repair (mckinney-electric-gate-motor-repair.jpg), tech with van at job (plano-technician-on-site.jpg), finished door exterior (orlando-new-garage-door-install.jpg). No stock photos.
+
