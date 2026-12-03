@@ -53,3 +53,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 
 ## 2026-12-03 (local-authority W2)
 - LOCAL-AUTHORITY.md: NAP re-check (no change), 2 winter GBP posts, 5 Q&A, descriptions, photo ideas, link ideas. Suggest adding "since 2017" to site.
+
+## 2026-12-03 (Thu, service page depth run)
+- Health check (scripted): 8/70 pages pass all checks (was 0/70). Script treats the 1x1 Google noscript pixel as ok (it has no alt by design).
+- Changed 8 service pages: cable-repair, off-track-repair, new-installation, maintenance, gate-installation, gate-motor-repair, electric-gate-repair, automatic-gate-opener. Each now has: 6 FAQs (visible, same style as spring-repair), Service + FAQPage JSON-LD, og:* tags, clean title (42-59 chars, removed duplicated "Stability Garage Doors" and "in our service areas"), meta description 120-160, internal links to related service/blog pages. Only on-site claims used ($69 tune-up, 10% / 15% offers, brands LiftMaster/Viking/FAAC, permit guidance).
+- Rankings (standard search, 3 queries): "garage door repair McKinney TX", "electric gate repair Arlington TX", "garage door opener repair McKinney TX stabilitygaragedoors.com": site NOT seen. Top: Angi, BBB, Thumbtack, HomeAdvisor, HomeGuide (directories dominate), Fast Fix Garage Door, DoorCraft, McKinney Garage Doors. No exact positions available.
+- Remaining health gaps (priority): og tags + alt-less pages on index, city pages, gate-repair-*, blogs; blogs lack canonical/JSON-LD/short titles (17 files); gate-repair-* titles/desc too long + no JSON-LD; city titles 61-63 chars (arlington, carrollton, mckinney, richardson); spring/opener/gate-repair/emergency/dfw og + titles; blog.html, blog-gate.html, gallery.
+- Next (Fri): internal linking + competitor gap; then batch og/canonical/JSON-LD for blogs.
