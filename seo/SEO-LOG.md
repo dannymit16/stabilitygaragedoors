@@ -50,3 +50,6 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 8. Add the emergency page link to the main nav/mobile menu on all pages (one batch edit, keep design).
 9. Finish canonicals on blog.html + 17 blogs, og tags, missing image alt (from baseline).
 10. Gate niche: add FAQ to gate-repair-<city> pages for Dallas, Frisco, Plano with local specifics (HOA/community gates, sliding gates).
+
+## 2026-12-03 (local-authority W2)
+- LOCAL-AUTHORITY.md: NAP re-check (no change), 2 winter GBP posts, 5 Q&A, descriptions, photo ideas, link ideas. Suggest adding "since 2017" to site.

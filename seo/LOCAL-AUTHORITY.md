@@ -71,3 +71,37 @@ Rules: no incentives, send to every customer (no filtering), never ask for fake/
 **Service descriptions (<=300 chars):** Garage Door Spring Replacement: "Broken torsion or extension springs replaced, door balanced and tested. Upfront price, free estimate." | Opener Repair & Installation: "Repair of any brand and new openers, including smart Wi-Fi models." | Off-Track & Cable Repair: "Door off track or cable snapped? We safely repair and realign." | Gate Repair & Installation: "Electric gate, motor and opener repair and installation." | Maintenance: "Annual tune-up: lubricate, tighten and test."
 **Photo ideas (real jobs only, GPS-free is fine; city in file name):** before/after spring replacement (frisco-torsion-spring-replacement.jpg), new opener install (allen-garage-door-opener-install.jpg), gate motor repair (mckinney-electric-gate-motor-repair.jpg), tech with van at job (plano-technician-on-site.jpg), finished door exterior (orlando-new-garage-door-install.jpg). No stock photos.
 
+
+
+---
+## WEEK OF 2026-12-03 (W2: GBP content + NAP re-check)
+**Top task:** Open the Google Business Profile and paste the 2 winter posts below, then add the 5 new Q&A answers and the service descriptions (10 min, no cost).
+
+### 1. NAP re-check (no change vs W1)
+Searches for the exact name and phone again surface only the same 2 Thumbtack pages (Dallas "Stability Garage Doors" inactive/deleted; Austin "Stability Garage Door" 2024). Still NOT FOUND: Yelp, BBB, Angi/HomeAdvisor, Nextdoor, Facebook, Yellow Pages, Manta, MapQuest, Foursquare, Bing, Apple, Chamber. W1 tasks (Bing Places, Apple Business Connect, Yelp, BBB) are still open; status board unchanged.
+Site fact check: "10% off for new customers" appears on gate service pages; "licensed & insured", "same-day appointments may be available" and Wi-Fi opener repair are on the site. "In business since 2017" is still NOT on the site (owner-stated only): suggest Danny adds it to the homepage.
+
+### 2. GBP posts (English, paste as-is; add a real job photo)
+**Post A (Update, Plano/Allen, winter):** "Cold snap in North Texas? Freezing weather can make a garage door stick to the concrete and put extra strain on springs and openers. If your door is slow, noisy or won't open, don't force it. Stability Garage Doors offers 24/7 emergency availability and upfront pricing for garage door and opener repair in Plano, Allen and nearby DFW cities. Call (945) 360-1274." CTA: Call now. Photo: plano-garage-door-winter-inspection.jpg
+**Post B (Offer, gate repair, Dallas/Frisco):** "New customer needing electric gate repair in Dallas or Frisco? New customers get 10% off gate services (see stabilitygaragedoors.com). Gate motor, opener and gate installation, free estimates. Call (945) 360-1274." CTA: Call now. (Offer is on the site gate pages; keep wording as listed there.)
+
+### 3. Five more Q&A (real questions only; answer as owner)
+1. My garage door won't open when it's freezing. What should I do? - Don't force it. Check that the bottom seal isn't frozen to the floor and that the opener has power. If it still won't move, call (945) 360-1274.
+2. Do you repair all garage door opener brands? - We repair openers including Wi-Fi models. Call (945) 360-1274 with your brand and symptoms.
+3. Can you fix an off-track garage door or a snapped cable? - Yes, off-track and cable repair is a core service. Do not operate the door until it is checked.
+4. Do you offer same-day service? - Same-day appointments may be available depending on schedule; call to confirm.
+5. Do you install new garage doors? - Yes, new garage door installation, plus gate installation.
+
+### 4. Service/product descriptions (<=300 chars, refresh)
+Emergency Garage Door Repair: "24/7 emergency availability for stuck, off-track or spring-broken doors across DFW. Upfront pricing before work starts." | Smart Opener Repair: "Repair and replacement of garage door openers, including Wi-Fi models." | Gate Motor Repair: "Electric gate motor and opener repair; new customers get 10% off gate services." | New Garage Door Installation: "Professional installation, free estimates."
+
+### 5. Photo ideas (real jobs only)
+frisco-garage-door-opener-repair.jpg | richardson-off-track-door-repair.jpg | garland-cable-replacement.jpg | dallas-electric-gate-motor.jpg | winter-seal-check-plano.jpg. Add 3-5 real photos per week; avoid stock images.
+
+### 6. New link ideas (free)
+- Ask Danny's suppliers/manufacturers he really buys from for a dealer/installer listing (needs real relationship).
+- Local nonprofit/school event sponsor pages in Plano/Frisco/Allen (only if he chooses to sponsor).
+- Offer a short, real "winter garage door checklist" quote to local news/community sites (Patch, city Facebook groups) via a genuine pitch.
+
+### 7. Press-style post (blog/social, paste-ready)
+"Stability Garage Doors reminds DFW homeowners to check their garage door before the next freeze: look at the bottom seal, listen for grinding, and call a professional rather than forcing a stuck door. The company offers 24/7 emergency availability. Call (945) 360-1274 or visit stabilitygaragedoors.com."
