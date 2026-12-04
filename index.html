@@ -579,7 +579,7 @@ footer{background:#060f22;padding:60px 5% 30px;border-top:4px solid var(--red)}
       <p class="hero-sub">Licensed, insured, and locally owned. We fix, install, and maintain garage doors and gates across <strong>Texas &amp; Florida</strong> — honest pricing and 24/7 emergency availability.</p>
       <div class="hero-btns">
         <a href="tel:9453601274" class="btn-red" onclick="return gtag_report_conversion('tel:9453601274');">📞 CALL FOR FREE ESTIMATE</a>
-        <a href="#services" class="btn-ghost">VIEW ALL SERVICES</a>
+        <button type="button" class="btn-ghost" id="qq-open" aria-haspopup="dialog">GET A QUICK QUOTE ONLINE</button>
       </div>
       <div class="trust-pills">
         <div class="trust-pill"><span class="trust-pill-dot"></span>Licensed &amp; Insured</div>
@@ -1019,5 +1019,83 @@ setInterval(rotate, 5500);
 })();
 </script>
 
+
+<!-- QUICK QUOTE POPUP -->
+<style>
+#qq-open{background:transparent;cursor:pointer}
+#qq-wrap{display:none;position:fixed;inset:0;z-index:100000;background:rgba(4,10,28,.72);align-items:flex-end;justify-content:center}
+#qq-wrap.qq-on{display:flex}
+#qq-box{background:#fff;color:#0a1535;width:100%;max-width:460px;border-radius:18px 18px 0 0;padding:14px 18px calc(22px + env(safe-area-inset-bottom));box-shadow:0 -12px 32px rgba(0,0,0,.4);max-height:92vh;overflow:auto}
+#qq-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+#qq-title{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:28px;text-transform:uppercase;margin:0}
+#qq-close{width:44px;height:44px;border:0;border-radius:22px;background:#eef0f5;color:#0a1535;font-size:24px;cursor:pointer}
+#qq-form{display:flex;flex-direction:column;gap:12px}
+.qq-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;border:0;padding:0;margin:0}
+.qq-opts label{display:block}
+.qq-opts input{position:absolute;opacity:0;pointer-events:none}
+.qq-opts span{display:flex;align-items:center;justify-content:center;height:48px;border:1.5px solid #c9d0df;border-radius:8px;font:500 15px Inter,system-ui,sans-serif;color:#33405c;background:#fff;cursor:pointer;text-align:center}
+.qq-opts input:checked+span{border:2px solid #d9692f;background:#fff1e8;color:#0a1535;font-weight:600}
+.qq-opts input:focus-visible+span{outline:3px solid #0a1535;outline-offset:2px}
+#qq-form input[type=text],#qq-form input[type=tel]{height:52px;box-sizing:border-box;border:1.5px solid #c9d0df;border-radius:8px;padding:0 14px;font:400 16px Inter,system-ui,sans-serif;color:#0f172a;width:100%}
+#qq-send{height:58px;border:0;border-radius:8px;background:#d9692f;color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:21px;letter-spacing:.6px;text-transform:uppercase;cursor:pointer}
+#qq-send[disabled]{opacity:.6}
+#qq-msg{margin:0;text-align:center;font-size:13px;color:#5b6477;min-height:18px}
+#qq-done{display:none;text-align:center;padding:20px 6px}
+#qq-done b{display:block;font-family:'Barlow Condensed',sans-serif;font-size:30px;text-transform:uppercase;margin-bottom:8px}
+@media(min-width:700px){#qq-wrap{align-items:center}#qq-box{border-radius:18px;max-width:440px}}
+</style>
+<div id="qq-wrap" role="dialog" aria-modal="true" aria-labelledby="qq-title">
+  <div id="qq-box">
+    <div id="qq-head"><h2 id="qq-title">Get your free quote</h2><button type="button" id="qq-close" aria-label="Close form">&times;</button></div>
+    <form id="qq-form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="b3087efe-8019-4983-a5aa-4fb7aaff596d">
+      <input type="hidden" name="subject" value="New lead - Homepage quick quote">
+      <input type="hidden" name="from_name" value="Stability Website">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="gclid" id="qq-gclid">
+      <input type="hidden" name="page" id="qq-page">
+      <fieldset class="qq-opts"><legend style="position:absolute;left:-9999px">What's wrong?</legend>
+        <label><input type="radio" name="problem" value="Broken spring" checked><span>Broken spring</span></label>
+        <label><input type="radio" name="problem" value="Won't open"><span>Won't open</span></label>
+        <label><input type="radio" name="problem" value="Opener issue"><span>Opener issue</span></label>
+        <label><input type="radio" name="problem" value="Something else"><span>Something else</span></label>
+      </fieldset>
+      <input type="text" name="name" placeholder="Your name" aria-label="Your name" required autocomplete="name">
+      <input type="tel" name="phone" placeholder="Phone number" aria-label="Phone number" required autocomplete="tel" inputmode="tel">
+      <button type="submit" id="qq-send">Send — get my free quote</button>
+      <p id="qq-msg">We call or text back within minutes during business hours.</p>
+    </form>
+    <div id="qq-done" role="status"><b>Thanks — we got it!</b>We'll contact you shortly.<br><br>Need it now? <a href="tel:9453601274" style="color:#d9692f;font-weight:700">Call (945) 360-1274</a></div>
+  </div>
+</div>
+<script>
+(function(){
+  var wrap=document.getElementById('qq-wrap'),open=document.getElementById('qq-open'),
+      form=document.getElementById('qq-form'),done=document.getElementById('qq-done'),
+      msg=document.getElementById('qq-msg'),send=document.getElementById('qq-send');
+  if(!wrap||!open||!form) return;
+  function show(){wrap.classList.add('qq-on');document.body.style.overflow='hidden';
+    try{document.getElementById('qq-gclid').value=new URLSearchParams(location.search).get('gclid')||'';}catch(e){}
+    document.getElementById('qq-page').value=location.href;
+    var f=form.querySelector('input[name=name]'); if(f) setTimeout(function(){f.focus();},50);}
+  function hide(){wrap.classList.remove('qq-on');document.body.style.overflow='';open.focus();}
+  open.addEventListener('click',show);
+  document.getElementById('qq-close').addEventListener('click',hide);
+  wrap.addEventListener('click',function(e){if(e.target===wrap)hide();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&wrap.classList.contains('qq-on'))hide();});
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); send.disabled=true; msg.textContent='Sending...';
+    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)})
+      .then(function(r){return r.json();})
+      .then(function(d){
+        if(d.success){
+          form.style.display='none';done.style.display='block';
+          try{gtag('event','generate_lead',{'event_category':'lead','service':'homepage_quick_quote'});}catch(e){}
+          try{if(window.fbq)fbq('track','Lead');}catch(e){}
+        }else{send.disabled=false;msg.textContent='Something went wrong — please call (945) 360-1274.';}
+      }).catch(function(){send.disabled=false;msg.textContent='Something went wrong — please call (945) 360-1274.';});
+  });
+})();
+</script>
 </body>
 </html>
