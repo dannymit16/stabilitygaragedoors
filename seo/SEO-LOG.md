@@ -69,3 +69,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Competitor gap: for Frisco, competitors rank with dedicated service+city pages ("broken spring repair Frisco", "spring replacement cost in Frisco"). Idea: city-specific spring/opener cost sections (only with prices already on site); city-service pages for top cities.
 - Backlog next: og tags + titles on the 15 DFW city pages and FL pages (FL metas 179-200 chars), gate-repair-* titles/metas (64-69 / 177-182) + og, index og, service pages og/titles (spring, opener, emergency, dfw), gate-repair.html og/title, blog.html/blog-gate.html/gallery, access-control blog.
 - Needs Danny: Search Console sitemap submission + verify GitHub Pages is live host (still open).
+
+## 2026-12-05 (Sat, GBP support)
+- Health check: 38/70 pass (was 23/70). Changed 14 gate-repair-<city> pages: title 45-55 chars, meta 120-160, og:* tags, Service JSON-LD (areaServed city, phone); fixed "Mckinney" typo -> McKinney on gate-repair-mckinney.
+- seo/GBP-DRAFTS.md: 2 GBP posts, 3 Q&As, review reply templates (site-stated facts only).
+- Rankings (standard search): garage door repair Plano TX; gate repair Dallas TX; garage door repair Orlando FL. Site NOT seen. Plano: Angi, HomeAdvisor, Plano Overhead, Precision Door; Dallas: Angi, BBB, MrHandyman, Thumbtack; Orlando: Angi, HomeAdvisor, OGD, a1garage, dgdoors, garagedoorsfl.com.
+- Remaining: og tags on 15 DFW city pages, FL pages (meta 179-200), index (title 81, meta 167, og), service pages (spring/opener/emergency/dfw/gates titles), gate-repair.html, blog.html, blog-gate.html, access-control blog, gallery (alt, JSON-LD, sizes). Broken "sms:" links flagged by script are false positives.
+- Next (Sun): health check + weekly summary; then Mon technical/linking.
