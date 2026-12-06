@@ -2,10 +2,49 @@
 Weekly file. Keep last 8 weeks + summary. Search tool returns ~10-16 unordered results, no exact positions, no map pack; "not seen" does not prove absence.
 
 ## Summary / what we learned
+- Week 2: still not seen in 12 more queries (24 total, 0 seen). Small-city queries are dominated by directories and lead-gen clones, so a strong city page should be able to break in. Week-1 changes (FAQ/schema, emergency page, city titles) are too recent (days) to show movement; re-check in ~3 weeks.
 - Stability did not appear in any of the first-page results for 12 queries in week 1 (baseline). No ranking movement is measurable yet.
 - Note: garagedoorsjd.com (J.D Garage Door) is a South Florida (Broward/Palm Beach) company, not DFW. It is not a DFW competitor. Its site has no FAQ, blog, city pages or schema, so it is a weak benchmark.
 - Real DFW pattern: city/service pages from Plano Overhead Door (planooverhead.com), Precision Door (precisiondoor.net), repairgaragedoors.com, Veteran Garage Door, DFW Affordable Garage Door, Garage Tec, Welborn, Suburban, plus Angi/HomeAdvisor/Yelp/BBB directories.
 - Gate queries (Dallas, Frisco) are won by gate-specialist domains (shieldgaterepair, automaticgaterepairdallas, gaterepairdallas, metrogaterepairdallas, 4suregates, jjgates), plus mrhandyman and directories. Gate niche looks less competitive; Stability has 15 gate-repair-city pages.
+
+## Week of 2026-12-06 (week 2)
+### Rankings seen (Stability seen: no, in all 12; search tool gives no positions or map pack)
+| query | top results seen |
+|---|---|
+| garage door repair Allen TX | planooverhead (allen page), anytimegaragedoor, repairgaragedoors.com, allengaragedoors.org, garagedoorrepairfrisco-tx.com, reliablegaragedoorrepair, ustx-garagedoors, msgaragedoors, garagetec |
+| garage door repair Carrollton TX | clopaydoor dealer (Garage Door Doctor), angi, homeadvisor, bbb, homeguide, thumbtack |
+| garage door repair Prosper TX | angi, homeadvisor, networx, planooverhead (spring page), pages.dev lead-gen sites |
+| garage door repair Wylie TX | angi, homeadvisor, homeguide, bbb, planooverhead |
+| garage door repair Rowlett TX | bbb, angi, homeadvisor, homeguide, expertise.com |
+| garage door repair Murphy TX | angi, planooverhead (5+ Murphy URLs), porch |
+| garage door repair Sachse TX | angi, thumbtack, homeadvisor, bbb, planooverhead |
+| garage door cable repair Plano TX | pages.dev lead-gen sites, angi, homeadvisor, planooverhead |
+| off track garage door repair Dallas | craigslist, pages.dev lead-gen, ogd.com, planooverhead |
+| sliding gate repair Plano TX | thumbtack, angi, A1 Gate Guys, bbb, homeguide |
+| garage door installation Frisco TX | angi, homeadvisor, homeguide, thumbtack, precisiondoor |
+| garage door repair Kissimmee FL | angi, thumbtack, bbb, a1garage, precisiondoor, dgdoors |
+Rotation next week: Mesquite, Richardson, Arlington, Garland, Sachse, McKinney; "garage door opener repair Frisco"; "gate opener repair Allen"; "hail damage garage door DFW"; "garage door spring repair Plano"; "garage door repair Winter Park FL"; "garage door repair Sanford FL".
+
+### Competitor findings (fetched: anytimegaragedoor Allen, garagetec Allen, planooverhead Allen)
+- Anytime Garage Door (Allen): ~2,000-2,500 body words, ~35 FAQs in 7 tabs, financing, first-time/military discount offers, 90-day repair / 180-day install warranty, no JSON-LD seen; city page is largely templated.
+- Garage Tec (Allen): ~1,300 words, 6 FAQs incl. hail damage repair vs replace and HOA gate work, covers BOTH garage doors and gates on the city page (sliding gate, UL 325 mention), lists nearby towns (Fairview, Lucas, Parker). Closest model to Stability's door+gate positioning.
+- Plano Overhead (Allen): ~1,000 words, 5 FAQs, "Neighborhoods We Serve" with named Allen neighborhoods and zip codes, many city URLs (5+ for Murphy alone) = heavy local-page coverage.
+- Many top-10 for small cities are directories (angi, homeadvisor, bbb, homeguide) and pages.dev lead-gen clones: low barrier, organic win likely via a strong dedicated city+service page.
+- Changed since last week: no visible changes detected (cannot diff).
+
+### Gaps vs Stability
+1. City pages lack named neighborhoods/zip codes and city-specific FAQs (Plano Overhead has them); Stability city pages share one template.
+2. Hail/storm damage FAQ (Garage Tec) and HOA-gate FAQ missing on city pages.
+3. No financing/warranty page (only state if real; not on site, so do not invent).
+4. Strengths: Stability pairs doors + gates on every city page, has 15 gate-city pages, 19 blogs, FAQ+schema.
+
+### Hypotheses
+1. City title/meta match query wording ("Garage Door Repair <City>, TX") and og tags now on all 15 DFW city pages.
+2. New spring-type and won't-close guides target informational long-tail and feed internal links to service pages.
+
+### Actions shipped this week (check next week)
+Titles/meta/og rewritten on 15 DFW city pages; 2 new blogs (torsion vs extension springs, garage door won't close) with Article+FAQPage schema, blog.html cards, sitemap; internal links from spring-repair and opener-repair to the new posts.
 
 ## Week of 2026-12-02 (week 1, baseline)
 ### Rankings seen (Stability seen: no, in all 12)

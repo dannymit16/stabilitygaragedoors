@@ -39,17 +39,17 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - New page emergency-garage-door-repair.html (sitemap, home footer, dfw page links).
 - Titles/meta rewritten on plano, frisco, mckinney, dallas, allen, arlington.
 
-## Priority backlog from competitor intel
-1. Remaining service pages (cable-repair, off-track-repair, new-installation, maintenance, gate-installation, gate-motor-repair, electric-gate-repair, automatic-gate-opener): add 5-6 useful FAQs + FAQPage JSON-LD each (same pattern as spring-repair).
-2. Rewrite titles/meta of carrollton, garland, mesquite, murphy, prosper, richardson, rowlett, sachse, wylie to "Garage Door Repair <City>, TX | Same-Day Service | Stability".
-3. Add LocalBusiness/Service JSON-LD to city pages (areaServed, phone, hours 24/7) without ratings unless already on site.
-4. Add real local content to Arlington, Richardson, Garland (neighborhoods, common local issues e.g. heat, clay soil shifting) with local FAQs; avoid near-duplicate text.
-5. New blog: "Torsion vs extension springs: how to tell which you have" (links to spring-repair).
-6. New blog: "Garage door won't close: sensors, tracks and openers" (links to opener-repair, off-track-repair, emergency page).
-7. Internal links: add link to emergency-garage-door-repair.html from spring/cable/off-track pages and relevant blogs.
-8. Add the emergency page link to the main nav/mobile menu on all pages (one batch edit, keep design).
-9. Finish canonicals on blog.html + 17 blogs, og tags, missing image alt (from baseline).
-10. Gate niche: add FAQ to gate-repair-<city> pages for Dallas, Frisco, Plano with local specifics (HOA/community gates, sliding gates).
+## Priority backlog from competitor intel (updated 2026-12-06)
+1. Add named neighborhoods + zip codes + 2 local FAQs (hail/storm damage, HOA/community gate) to allen, plano, frisco, mckinney (only real, verifiable local facts; no template copy).
+2. Same local content for carrollton, richardson, garland, arlington, mesquite.
+3. og tags + short titles/meta on FL pages (meta 179-200 chars) and index.
+4. og/title/meta on spring-repair, opener-repair, emergency, dfw-garage-door-repair, gates, gate-repair.html, blog.html, blog-gate.html, gallery, access-control blog.
+5. New blog: "Garage door hail damage: repair or replace panels?" (links to new-installation, spring-repair).
+6. New blog: "HOA and community gates in DFW: repair vs replace" (links to gate-repair, gate-installation).
+7. Add Service/FAQ section on cable-repair for "garage door cable repair <city>" using plano/dallas wording, plus link from city pages.
+8. Link new blogs (torsion vs extension, won't close) from cable-repair, off-track-repair, emergency page and relevant city FAQs.
+9. Add emergency page link to main nav/mobile menu on all pages (one batch).
+10. Remaining img alt/width/height on gallery and dfw page.
 
 ## 2026-12-03 (local-authority W2)
 - LOCAL-AUTHORITY.md: NAP re-check (no change), 2 winter GBP posts, 5 Q&A, descriptions, photo ideas, link ideas. Suggest adding "since 2017" to site.
@@ -76,3 +76,7 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (standard search): garage door repair Plano TX; gate repair Dallas TX; garage door repair Orlando FL. Site NOT seen. Plano: Angi, HomeAdvisor, Plano Overhead, Precision Door; Dallas: Angi, BBB, MrHandyman, Thumbtack; Orlando: Angi, HomeAdvisor, OGD, a1garage, dgdoors, garagedoorsfl.com.
 - Remaining: og tags on 15 DFW city pages, FL pages (meta 179-200), index (title 81, meta 167, og), service pages (spring/opener/emergency/dfw/gates titles), gate-repair.html, blog.html, blog-gate.html, access-control blog, gallery (alt, JSON-LD, sizes). Broken "sms:" links flagged by script are false positives.
 - Next (Sun): health check + weekly summary; then Mon technical/linking.
+
+## 2026-12-06 (Sun, competitor intel W2)
+- Rankings (12 queries, standard/extended): site not seen. Details in COMPETITOR-INTEL.md.
+- Shipped: 15 DFW city pages new titles/meta + og tags; 2 new blogs (blog-torsion-vs-extension-springs, blog-garage-door-wont-close) with Article+FAQPage JSON-LD, blog.html cards and sitemap entries; links added from spring-repair and opener-repair.
