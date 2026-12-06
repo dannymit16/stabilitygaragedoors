@@ -80,3 +80,11 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 ## 2026-12-06 (Sun, competitor intel W2)
 - Rankings (12 queries, standard/extended): site not seen. Details in COMPETITOR-INTEL.md.
 - Shipped: 15 DFW city pages new titles/meta + og tags; 2 new blogs (blog-torsion-vs-extension-springs, blog-garage-door-wont-close) with Article+FAQPage JSON-LD, blog.html cards and sitemap entries; links added from spring-repair and opener-repair.
+
+## 2026-12-06 (Sun, health check + week summary, 2nd run)
+- Health check: 64/72 pass after fixes (was 47/72 at start of run).
+- Changed 19 files: 5 FL city pages (meta 132-137 chars + og:* tags); 8 DFW city pages (arlington, carrollton, garland, mckinney, mesquite, prosper, richardson, rowlett: titles 42-45 chars, og:title synced); spring-repair, opener-repair, emergency, dfw-garage-door-repair, gates, gate-repair (titles 45-52, metas 136-149, og:* added).
+- Remaining: blog-gate-access-control-options (title 85, no canonical/og/JSON-LD), blog.html + blog-gate.html (meta short, canonical, og, JSON-LD, image sizes), gallery (alt, sizes, og, JSON-LD), index (title 69, og:description/url), dfw page img sizes, gates.html JSON-LD, privacy-policy (noindex, low priority).
+- Rankings (standard): "garage door opener repair McKinney TX", "electric gate repair Arlington TX": site NOT seen. McKinney: Angi, HomeAdvisor, Thumbtack (DoorCraft, Fast Fix, On Call), BBB. Arlington: Angi (Momentum Gate Systems), BBB, HomeGuide, 4 Sure Gates.
+- Week summary: health 0/69 -> 64/72; 2 new blogs, city/gate-repair/service pages got titles, meta, og and schema; gate-repair orphans linked. Site still not visible in any tracked query (directories dominate), likely indexing/authority issue.
+- Next (Mon): technical/CWV + internal linking; then access-control blog, blog indexes, index.html, gallery.
