@@ -97,3 +97,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (standard): garage door repair Plano TX; garage door repair Allen TX; gate repair Dallas TX; garage door repair Orlando FL; brand query "stabilitygaragedoors.com". Site NOT seen in any, incl. the brand query (results showed unrelated sites) -> strong sign the domain is not indexed yet. Plano: Angi, HomeAdvisor, Plano Overhead, Precision Door, HomeGuide. Allen: Angi, HomeAdvisor, BBB, OGD. Dallas gate: Angi, BBB, MrHandyman, Thumbtack. Orlando: Angi, HomeAdvisor, OGD, a1garage, dgdoors, garagedoorsfl.com.
 - Backlog unchanged (see 2026-12-06 list): local content for city pages (Wed), hail/HOA blogs, emergency page in nav.
 - Needs Danny: Google Search Console -> verify domain + submit sitemap.xml + request indexing of home page; confirm GitHub Pages is the live host.
+
+## 2026-12-08 (Tue, new blog)
+- Health check: 71/73 pass (gallery = empty lightbox placeholder img, privacy-policy = noindex on purpose).
+- Published blog-garage-door-hail-damage.html (~900 words, Article + FAQPage JSON-LD, 5 FAQs, links to off-track, new-installation, spring, cable, emergency, cost guide, plano/frisco/allen/mckinney); blog.html card, sitemap entry; inbound links from new-installation.html and blog-garage-door-repair-cost-texas.html. No prices/insurance promises claimed.
+- Rankings (standard): garage door repair Frisco TX; gate repair Dallas TX; brand query stabilitygaragedoors.com. Site NOT seen in any (brand query returned unrelated results -> still looks unindexed). Frisco: Thumbtack, HomeAdvisor, Angi, HomeGuide, Precision Door. Dallas gates: Angi, BBB, MrHandyman, Thumbtack.
+- Backlog: HOA/community gates blog, city local content (Wed), emergency page in nav.
+- Needs Danny: Search Console (verify + submit sitemap + request indexing) — still open.
