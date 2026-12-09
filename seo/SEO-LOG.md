@@ -104,3 +104,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (standard): garage door repair Frisco TX; gate repair Dallas TX; brand query stabilitygaragedoors.com. Site NOT seen in any (brand query returned unrelated results -> still looks unindexed). Frisco: Thumbtack, HomeAdvisor, Angi, HomeGuide, Precision Door. Dallas gates: Angi, BBB, MrHandyman, Thumbtack.
 - Backlog: HOA/community gates blog, city local content (Wed), emergency page in nav.
 - Needs Danny: Search Console (verify + submit sitemap + request indexing) — still open.
+
+## 2026-12-09 (Wed, city page)
+- Health check: 71/73 pass (gallery = empty lightbox placeholder img, privacy-policy = noindex on purpose). No new issues.
+- allen.html strengthened: new "Garage Door Help for Allen Homeowners" section (zip codes 75002/75013, existing neighborhoods, weather context, symptom-to-service guidance, 10 internal links to service/blog/gate/nearby city pages), 3 new unique FAQs (broken spring bang, storm damage, gate openers) + matching FAQPage JSON-LD; removed a duplicated sentence in FAQ 1. No new factual claims beyond site content.
+- Rankings (standard): garage door repair Allen TX; garage door opener repair McKinney TX; electric gate repair Arlington TX; brand query stabilitygaragedoors.com. Site NOT seen in any (brand query: unrelated results). Allen: Angi, HomeAdvisor, BBB, HomeGuide, OGD. McKinney: Angi, HomeAdvisor, Thumbtack (DoorCraft, On Call, Fast Fix), BBB. Arlington gates: Angi (Momentum Gate Systems), BBB, HomeGuide, 4 Sure Gates.
+- Backlog: local content for frisco, mckinney, carrollton, richardson, garland, arlington, mesquite (one per Wed); HOA/community gates blog; emergency page in nav.
+- Needs Danny: Search Console verify + sitemap + request indexing (still open).
