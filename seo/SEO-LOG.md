@@ -111,3 +111,6 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (standard): garage door repair Allen TX; garage door opener repair McKinney TX; electric gate repair Arlington TX; brand query stabilitygaragedoors.com. Site NOT seen in any (brand query: unrelated results). Allen: Angi, HomeAdvisor, BBB, HomeGuide, OGD. McKinney: Angi, HomeAdvisor, Thumbtack (DoorCraft, On Call, Fast Fix), BBB. Arlington gates: Angi (Momentum Gate Systems), BBB, HomeGuide, 4 Sure Gates.
 - Backlog: local content for frisco, mckinney, carrollton, richardson, garland, arlington, mesquite (one per Wed); HOA/community gates blog; emergency page in nav.
 - Needs Danny: Search Console verify + sitemap + request indexing (still open).
+
+## 2026-12-10 (Thu, local-authority W3)
+- LOCAL-AUTHORITY.md: NAP spot-check (no change; only 2 Thumbtack pages), seasonal hooks (freeze/holiday), 2 press-style releases + reporter pitch, 2 GBP posts, partnership ideas, 5 link targets. Top task: publish freeze-prep post on GBP/Facebook + pitch local outlets; still open: Bing Places, Apple, Yelp, BBB.

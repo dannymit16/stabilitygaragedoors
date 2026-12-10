@@ -105,3 +105,46 @@ frisco-garage-door-opener-repair.jpg | richardson-off-track-door-repair.jpg | ga
 
 ### 7. Press-style post (blog/social, paste-ready)
 "Stability Garage Doors reminds DFW homeowners to check their garage door before the next freeze: look at the bottom seal, listen for grinding, and call a professional rather than forcing a stuck door. The company offers 24/7 emergency availability. Call (945) 360-1274 or visit stabilitygaragedoors.com."
+
+
+---
+## WEEK OF 2026-12-10 (W3: PR / seasonal + NAP spot-check)
+**Top task:** Publish the freeze-season press post below on the Google Business Profile (as an Update) and on a Facebook Business page, then email the same text to 3 local community outlets (Community Impact McKinney/Plano, Patch, Axios Dallas tips line) as a genuine tip/offer to quote Danny. Also still open from W1: Bing Places + Apple Business Connect + Yelp + BBB (free, ~1 hour total).
+
+### 1. NAP spot-check (no change)
+Search for the exact name + phone returns only the same 2 Thumbtack pages (Dallas "Stability Garage Doors" inactive/deleted; Austin "Stability Garage Door"). Everything else on the status board stays NOT FOUND / open. "Since 2017" still is NOT on the site (owner-stated only). Please add it to the homepage so it can be used in every listing.
+
+### 2. Seasonal hooks (timely: Axios Dallas ran "When and how to protect your North Texas home against a freeze" on 2026-12-04, https://www.axios.com/local/dallas/2026/12/04/texas-home-cold-weather-freeze; local outlets are covering freeze prep right now)
+- Freeze/ice: door frozen to the slab, brittle weather seal, springs and cables under extra strain, opener struggling in cold. Safe tips only: do not force the door, do not touch springs/cables.
+- Winter power outages: manual release, door won't re-engage (links to site blog on opener after power outage).
+- Spring storm season (Mar-May): hail/wind panel damage (links to site hail blog).
+- Summer heat (Jun-Aug): attic-heated garages, springs and openers wear faster, tune-up ($69 tune-up is on the site).
+- Holiday: homes with packages/guests, door safety check before travel (reverse-sensor test).
+
+### 3. Press-style announcements (paste as-is; facts only from the site)
+**A. Freeze-prep release (headline: "DFW Garage Door Pros Share a 5-Minute Pre-Freeze Check")**
+"Stability Garage Doors, serving Plano, Frisco, McKinney, Allen, Dallas and surrounding DFW cities, is sharing a simple pre-freeze check for homeowners: (1) look at the bottom seal and clear any ice or debris so the door doesn't freeze to the concrete; (2) listen for grinding or popping when the door moves; (3) test the auto-reverse by placing a roll of paper towels under the door; (4) if the door is stuck, off track or you hear a loud bang, stop using it and call a professional instead of forcing it. Springs and cables are under high tension and should not be adjusted at home. Stability Garage Doors is licensed and insured, offers 24/7 emergency availability and free estimates. Call (945) 360-1274 or visit https://stabilitygaragedoors.com/." (Auto-reverse test is a standard manufacturer-recommended safety check; Danny: confirm you are comfortable recommending it.)
+**B. Gate owners release (headline: "Cold Weather and Electric Gates: When to Call for Repair")**
+"Cold snaps can slow electric gate openers and weaken batteries. Stability Garage Doors repairs and installs electric gates, gate motors and openers across DFW. Slow movement, grinding or a gate that won't close fully are signs to call. Free estimates, 24/7 emergency availability. (945) 360-1274, https://stabilitygaragedoors.com/gate-repair.html"
+**C. Community expert offer (email to a local reporter, only if Danny agrees to be quoted):** "Hi [Name], I'm Danny with Stability Garage Doors (locally owned, DFW). If you're covering freeze prep, I can give a short quote on what garage doors and gates do in the cold and what homeowners can safely check themselves. Happy to answer by phone or email: (945) 360-1274 / stabilitygaragedoors@gmail.com."
+
+### 4. Community partnership ideas (free or optional-cost; Danny chooses)
+- Offer a free "garage door safety check" talk or handout to HOA boards/neighborhood associations in Plano, Frisco, McKinney, Allen (real backlink if they list vendors; ask for a link on their resources page).
+- Free safety check for a local senior center or first-responder family event (donate time, not discounts to fake reviews); ask the host to credit/link.
+- Sponsor a youth team or school event only if budget allows; request a link on the sponsor page (no paid links, just a real sponsorship acknowledgment).
+- Join local Facebook/Nextdoor neighborhood groups as a business (follow group rules, no spam), answer garage questions honestly.
+
+### 5. GBP post pair for the holidays (paste as-is; add a real job photo)
+**Post C (Update, Allen/McKinney):** "Holiday travel coming up? Test your garage door's safety reverse before you go: place a roll of paper towels under the door and close it. It should reverse on contact. If it doesn't, call Stability Garage Doors at (945) 360-1274 for opener repair in Allen, McKinney and nearby DFW cities. 24/7 emergency availability." CTA: Call now. Photo: mckinney-opener-safety-check.jpg
+**Post D (Update, Richardson/Garland, freeze):** "Freezing morning and the door won't budge? Don't force it. Clear ice from the bottom seal and make sure the opener has power. Still stuck? Stability Garage Doors offers 24/7 emergency availability and free estimates in Richardson, Garland and across DFW. Call (945) 360-1274." CTA: Call now. Photo: richardson-garage-door-winter-check.jpg
+
+### 6. Link targets this week (ranked; free)
+1. Qwoted / Featured expert profile - real expert answers on garage door safety (HARO ended). qwoted.com
+2. Community Impact (McKinney/Plano/Frisco editions) reader-tip / business news submission - send release A. communityimpact.com
+3. Patch (Plano, Frisco, McKinney, Allen) community announcement submissions - release A. patch.com
+4. City economic development "business spotlight / new business directory" pages (Plano, Frisco, McKinney, Allen) - ask if a free listing exists.
+5. Neighborhood association/HOA resource pages - offer the safety handout above.
+
+### 7. Reviews reminder (unchanged templates in W1). Add a seasonal line to the SMS: "...and if you like, mention the city and service in your review." Never offer incentives; send to every customer.
+
+### Status board changes this week: none (still open: Bing Places, Apple Business Connect, Yelp, BBB, Facebook, Nextdoor; confirm which Thumbtack page is Danny's).
