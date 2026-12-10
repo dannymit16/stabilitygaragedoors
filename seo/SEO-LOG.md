@@ -114,3 +114,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 
 ## 2026-12-10 (Thu, local-authority W3)
 - LOCAL-AUTHORITY.md: NAP spot-check (no change; only 2 Thumbtack pages), seasonal hooks (freeze/holiday), 2 press-style releases + reporter pitch, 2 GBP posts, partnership ideas, 5 link targets. Top task: publish freeze-prep post on GBP/Facebook + pitch local outlets; still open: Bing Places, Apple, Yelp, BBB.
+
+## 2026-12-10 (Thu, service page depth, daily run)
+- Health check: 71/73 pass (gallery = empty lightbox placeholder img, privacy-policy = noindex on purpose).
+- gates.html (gate hub page, 734 words): the "Our Gate Services" grid was EMPTY (bug) -> now 6 cards linking to gate-repair, gate-installation, gate-motor-repair, electric-gate-repair, automatic-gate-opener, blog-gate; added id="services" anchor (hero button target); new 5-question FAQ section + FAQPage JSON-LD (site-stated facts only: free estimates, 24/7 line, same-day may be available). sitemap lastmod updated.
+- Rankings (standard): "garage spring replacement Frisco TX", "garage door repair Carrollton TX", "gate repair Plano TX", "site:stabilitygaragedoors.com". Site NOT seen in any; site: query returned unrelated sites -> domain still looks unindexed. Frisco: HomeAdvisor, planooverhead.com, Thumbtack, HomeBlue, HomeGuide. Carrollton: Angi, HomeAdvisor, Clopay dealer, BBB. Plano gates: Angi, BBB, Thumbtack, HomeGuide.
+- Backlog: dfw-garage-door-repair.html is thin (410 words, no FAQ); emergency page has only 11 inbound links; city local content for frisco/mckinney/carrollton etc.; HOA gates blog.
+- Needs Danny: Search Console verify + sitemap + request indexing (still open, top priority).
