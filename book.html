@@ -53,6 +53,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red)}
 .msg{font-size:14px;color:#b42318;margin-top:10px;font-weight:600}.hp{position:absolute;left:-9999px}
 .ok{text-align:center;padding:26px 16px}.ok .big{font-size:52px}.ok h2{font-size:30px;color:var(--navy);margin:6px 0}.ok p{margin-top:8px;line-height:1.45}
 .rev{display:inline-flex;gap:8px;align-items:center;margin-top:12px;background:rgba(255,255,255,.12);border-radius:20px;padding:6px 14px;font-weight:700;font-size:14px}.rev i{color:#ffb400;font-style:normal;letter-spacing:2px}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pics img{width:100%;height:210px;object-fit:cover;object-position:center 25%;border-radius:12px;display:block}.cap{font-size:13px;font-weight:700;color:#64748b;text-align:center;margin:8px 0 14px}
 .pic{width:100%;border-radius:12px;display:block;max-height:230px;object-fit:cover;object-position:center 30%;margin-bottom:12px}
 .left{background:#fff4ec;border:1px solid #f5c9a8;color:var(--red2);font-weight:700;border-radius:9px;padding:8px 12px;font-size:14px;margin-bottom:12px}
 .how{counter-reset:h}.how li{list-style:none;position:relative;padding:0 0 12px 38px;font-size:15px;line-height:1.4}.how li::before{counter-increment:h;content:counter(h);position:absolute;left:0;top:0;background:var(--navy);color:#fff;border-radius:50%;width:26px;height:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}.how li:last-child{padding-bottom:0}
@@ -64,7 +65,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red)}
 <div class="trust"><span>Same-week service</span><span>Upfront pricing</span><span>Licensed &amp; insured</span></div></section>
 <div class="wrap">
 <div id="flow">
- <div class="card"><img class="pic" src="ads/fix3.jpg" alt="Stability technician arriving at your home" loading="lazy"><div class="step"><b>1</b>Pick a day &amp; time</div><div class="left" id="left" hidden></div><div class="days" id="days"><p style="padding:8px">Loading available times…</p></div><div class="slots" id="slots"></div></div>
+ <div class="card"><div class="pics"><img src="ads/tech-truck.jpg" alt="Your Stability Garage Doors technician" loading="lazy"><img src="ads/tech-work.jpg" alt="Stability technician repairing a garage door" loading="lazy"></div><p class="cap">Real technicians. Real trucks. Local to DFW.</p><div class="step"><b>1</b>Pick a day &amp; time</div><div class="left" id="left" hidden></div><div class="days" id="days"><p style="padding:8px">Loading available times…</p></div><div class="slots" id="slots"></div></div>
  <form class="card" id="f" novalidate>
   <div class="step"><b>2</b>Your details</div>
   <div class="sum" id="sum" hidden></div>
