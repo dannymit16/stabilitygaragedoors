@@ -1,0 +1,59 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0B1F4B"><link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Stability%20Schedule%22%2C%22short_name%22%3A%22Schedule%22%2C%22display%22%3A%22standalone%22%2C%22start_url%22%3A%22%2Fadmin%22%2C%22background_color%22%3A%22%230B1F4B%22%2C%22theme_color%22%3A%22%230B1F4B%22%7D">
+<title>לוח זמנים – Stability</title>
+<style>
+:root{--navy:#0B1F4B;--or:#e8631a;--ok:#1f9d55;--bg:#f3f5f9}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Arial;background:var(--bg);color:#142033}
+header{background:var(--navy);color:#fff;padding:14px 16px;position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center}
+header b{font-size:18px}main{padding:12px;max-width:760px;margin:auto}
+.card{background:#fff;border-radius:12px;padding:12px;margin-bottom:12px;box-shadow:0 1px 4px #0001}
+.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.dh b{font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.s{border:0;border-radius:9px;padding:10px 4px;font-size:13px;font-weight:700;cursor:pointer;line-height:1.25}
+.s small{display:block;font-weight:500;font-size:11px}
+.s.open{background:#e3f6ea;color:#14663a}.s.part{background:#fff0e1;color:#a24a0c}.s.full{background:#ffd9c2;color:#8a3200}.s.closed{background:#e5e8ee;color:#6b7788}.s.past{opacity:.4;pointer-events:none}
+button.t{border:0;background:var(--navy);color:#fff;border-radius:8px;padding:7px 10px;font-size:12px;cursor:pointer}button.t.g{background:#e5e8ee;color:#142033}
+.bk{border-top:1px solid #e5e8ee;padding:8px 0;font-size:14px}.bk .r{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}.bk a{background:var(--or);color:#fff;text-decoration:none;border-radius:8px;padding:7px 11px;font-size:13px}.bk a.w{background:#25a244}
+#login{max-width:320px;margin:20vh auto;text-align:center}#login input{width:100%;padding:14px;font-size:20px;text-align:center;border-radius:10px;border:1px solid #ccd;margin:12px 0}
+#login button{width:100%;padding:14px;border:0;border-radius:10px;background:var(--or);color:#fff;font-size:17px;font-weight:700}
+.legend{display:flex;gap:10px;font-size:12px;margin-bottom:10px;flex-wrap:wrap}.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-left:4px;vertical-align:-1px}
+.set label{display:inline-block;margin:4px 8px 4px 0;font-size:14px}.set input[type=number]{width:60px;padding:6px}
+</style></head><body>
+<div id="login" hidden><h2>🔒 לוח זמנים</h2><input id="pin" type="password" inputmode="numeric" placeholder="קוד"><button onclick="login()">כניסה</button><p id="err" style="color:#c00"></p></div>
+<div id="app" hidden>
+<header><b>Stability · לוח זמנים</b><button class="t g" onclick="load()">רענון</button></header>
+<main>
+<div class="legend"><span><i style="background:#e3f6ea"></i>פנוי</span><span><i style="background:#fff0e1"></i>חלקי</span><span><i style="background:#ffd9c2"></i>מלא</span><span><i style="background:#e5e8ee"></i>סגור</span><span>(לחיצה = פתיחה/סגירה)</span></div>
+<div id="days"></div>
+<div class="card set"><b>הגדרות קבועות</b><div id="set"></div></div>
+</main></div>
+<script>
+const API='https://fuvneveypgdggoaxhekn.supabase.co/functions/v1/booking';let TOK=localStorage.getItem('tok')||'';let S=null;
+const DN=['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'];
+async function api(p,b){const r=await fetch(API+p,{method:b?'POST':'GET',headers:{'content-type':'application/json',authorization:'Bearer '+TOK},body:b?JSON.stringify(b):undefined});if(r.status===401){TOK='';localStorage.removeItem('tok');show();throw 0}return r.json()}
+function show(){document.getElementById('login').hidden=!!TOK;document.getElementById('app').hidden=!TOK;if(TOK)load()}
+async function login(){const r=await fetch(API+'/api/admin/login',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({pin:document.getElementById('pin').value})});const j=await r.json();if(j.token){TOK=j.token;localStorage.setItem('tok',TOK);show()}else document.getElementById('err').textContent='קוד שגוי'}
+const lab=h=>{const f=x=>x%12||12,a=x=>x>=12?'PM':'AM';return f(h)+(a(h)===a(h+2)?'':a(h))+'–'+f(h+2)+a(h+2)};
+async function load(){S=await api('/api/admin/week');render()}
+function render(){
+ const bk=S.bookings,el=document.getElementById('days');el.innerHTML='';
+ S.days.forEach(d=>{
+  const dt=new Date(d.date+'T12:00:00Z'),dm=(dt.getUTCMonth()+1)+'/'+dt.getUTCDate();
+  const c=document.createElement('div');c.className='card';
+  const anyOpen=d.slots.some(s=>s.open);
+  c.innerHTML=`<div class="dh"><b>${DN[d.dow]} ${dm}${d.date===S.today?' · היום':''}</b><button class="t ${anyOpen?'g':''}" data-day="${d.date}" data-open="${anyOpen?0:1}">${anyOpen?'סגור את כל היום':'פתח יום'}</button></div><div class="grid"></div><div class="bl"></div>`;
+  const g=c.querySelector('.grid');
+  d.slots.forEach(s=>{const b=document.createElement('button');
+   const cls=!s.open?'closed':s.booked>=s.capacity?'full':s.booked>0?'part':'open';
+   b.className='s '+cls+(s.past?' past':'');b.innerHTML=`${lab(s.hour)}<small>${s.open?s.booked+'/'+s.capacity:'סגור'}</small>`;
+   b.onclick=async()=>{await api('/api/admin/slot',{date:d.date,hour:s.hour,open:!s.open});load()};g.appendChild(b)});
+  const list=bk.filter(x=>x.slot_date===d.date);
+  c.querySelector('.bl').innerHTML=list.map(x=>{const ph=x.phone.replace(/\D/g,'');const wa=(ph.length===10?'1':'')+ph;return `<div class="bk"><b>${lab(x.start_hour)}</b> · ${esc(x.name)}<br>📍 ${esc(x.address)}<br>🔧 ${esc(x.issue||'-')}<div class="r"><a href="tel:${ph}">📞 חייג</a><a class="w" href="https://wa.me/${wa}">💬 וואטסאפ</a><button class="t g" onclick="cancelB('${x.id}')">בטל</button></div></div>`}).join('');
+  c.querySelector('[data-day]').onclick=async e=>{const t=e.target;await api('/api/admin/day',{date:t.dataset.day,open:t.dataset.open==='1'});load()};
+  el.appendChild(c)});
+ const t=S.template,sd=document.getElementById('set');
+ sd.innerHTML='<div>ימים פתוחים קבועים:</div>'+DN.map((n,i)=>`<label><input type="checkbox" data-d="${i}" ${t.open_days.includes(i)?'checked':''}> ${n}</label>`).join('')+`<div style="margin-top:8px"><label>עבודות בחלון: <input type="number" id="cap" min="1" value="${t.capacity}"></label><label>הזמנה לפחות <input type="number" id="lead" min="0" value="${t.min_lead_hours}"> שעות מראש</label></div><button class="t" onclick="saveSet()">שמור הגדרות</button>`}
+async function saveSet(){const t={...S.template,open_days:[...document.querySelectorAll('[data-d]')].filter(x=>x.checked).map(x=>+x.dataset.d),capacity:+document.getElementById('cap').value||1,min_lead_hours:+document.getElementById('lead').value||0};await api('/api/admin/template',t);load()}
+async function cancelB(id){if(confirm('לבטל את ההזמנה?')){await api('/api/admin/cancel',{id});load()}}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+show();
+</script></body></html>
