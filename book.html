@@ -52,14 +52,19 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red)}
 .go:disabled{background:#c7ccd6}.sum{background:#fff4ec;border-radius:9px;padding:10px 12px;font-weight:600;color:var(--red2);margin-bottom:6px;font-size:15px}
 .msg{font-size:14px;color:#b42318;margin-top:10px;font-weight:600}.hp{position:absolute;left:-9999px}
 .ok{text-align:center;padding:26px 16px}.ok .big{font-size:52px}.ok h2{font-size:30px;color:var(--navy);margin:6px 0}.ok p{margin-top:8px;line-height:1.45}
+.rev{display:inline-flex;gap:8px;align-items:center;margin-top:12px;background:rgba(255,255,255,.12);border-radius:20px;padding:6px 14px;font-weight:700;font-size:14px}.rev i{color:#ffb400;font-style:normal;letter-spacing:2px}
+.pic{width:100%;border-radius:12px;display:block;max-height:230px;object-fit:cover;object-position:center 30%;margin-bottom:12px}
+.left{background:#fff4ec;border:1px solid #f5c9a8;color:var(--red2);font-weight:700;border-radius:9px;padding:8px 12px;font-size:14px;margin-bottom:12px}
+.how{counter-reset:h}.how li{list-style:none;position:relative;padding:0 0 12px 38px;font-size:15px;line-height:1.4}.how li::before{counter-increment:h;content:counter(h);position:absolute;left:0;top:0;background:var(--navy);color:#fff;border-radius:50%;width:26px;height:26px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}.how li:last-child{padding-bottom:0}
 .fine{text-align:center;font-size:12.5px;color:#64748b;padding:0 16px 24px}
 </style></head><body>
 <div class="top"><div class="brand">Stability Garage Doors<small>DFW · Orlando</small></div><a class="call" href="tel:+19453601274" id="callTop">📞 (945) 360-1274</a></div>
 <section class="hero"><h1>Garage Door Down?<br><span>Book Your Repair</span> Today</h1><p>Pick a time that works — a licensed technician comes to you.</p>
+<div class="rev"><i>★★★★★</i> 5.0 · 138 Google reviews</div>
 <div class="trust"><span>Same-week service</span><span>Upfront pricing</span><span>Licensed &amp; insured</span></div></section>
 <div class="wrap">
 <div id="flow">
- <div class="card"><div class="step"><b>1</b>Pick a day &amp; time</div><div class="days" id="days"><p style="padding:8px">Loading available times…</p></div><div class="slots" id="slots"></div></div>
+ <div class="card"><img class="pic" src="ads/fix3.jpg" alt="Stability technician arriving at your home" loading="lazy"><div class="step"><b>1</b>Pick a day &amp; time</div><div class="left" id="left" hidden></div><div class="days" id="days"><p style="padding:8px">Loading available times…</p></div><div class="slots" id="slots"></div></div>
  <form class="card" id="f" novalidate>
   <div class="step"><b>2</b>Your details</div>
   <div class="sum" id="sum" hidden></div>
@@ -73,7 +78,12 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red)}
   <div class="msg" id="msg" hidden></div>
  </form>
 </div>
-<div class="card ok" id="done" hidden><div class="big">✅</div><h2>You're booked!</h2><p id="doneTxt"></p><p>We'll text/call you to confirm. Need us sooner? Call <a href="tel:+19453601274"><b>(945) 360-1274</b></a>.</p></div>
+<div class="card ok" id="done" hidden><div class="big">✅</div><h2>You're booked!</h2><p id="doneTxt"></p><p>Your technician will call or text you about 30 minutes before arriving — please keep your phone handy. Need us sooner? Call <a href="tel:+19453601274"><b>(945) 360-1274</b></a>.</p></div>
+<div class="card"><div class="step">What happens next</div><ol class="how">
+<li><b>Your appointment is saved</b> on our schedule right away.</li>
+<li><b>Your technician contacts you about 30 minutes before arriving</b> by call or text. Please keep your phone nearby and answer calls and texts.</li>
+<li><b>Questions before the visit?</b> Call or text us anytime at <a href="tel:+19453601274"><b>(945) 360-1274</b></a>.</li>
+<li><b>Upfront quote before any work begins.</b> No payment now.</li></ol></div>
 <p class="fine">No payment now. You'll get an upfront quote before any work begins.</p>
 </div>
 <script>
@@ -86,7 +96,8 @@ const source={};['utm_source','utm_medium','utm_campaign','utm_content','utm_ter
 fetch(API+'/api/availability').then(r=>r.json()).then(j=>{data=j.days||[];renderDays();if(data.length){const f=data.find(d=>d.slots.some(s=>s.available));if(f)pickDay(f.date)}else $('days').innerHTML='<p style="padding:8px">No times available right now — please call us.</p>'}).catch(()=>{$('days').innerHTML='<p style="padding:8px">Could not load times. Please call (945) 360-1274.</p>'});
 function renderDays(){const t=new Date().toISOString().slice(0,10);$('days').innerHTML=data.map(d=>{const dt=new Date(d.date+'T12:00:00Z'),has=d.slots.some(s=>s.available);return `<div class="day ${has?'':'none'} ${d.date===selDate?'sel':''}" data-d="${d.date}"><small>${DN[dt.getUTCDay()]}</small><strong>${dt.getUTCDate()}</strong><em>${MN[dt.getUTCMonth()]}</em></div>`}).join('');
  document.querySelectorAll('.day').forEach(e=>e.onclick=()=>pickDay(e.dataset.d))}
-function pickDay(d){selDate=d;selSlot=null;renderDays();const day=data.find(x=>x.date===d);$('slots').innerHTML=day.slots.map(s=>`<button type="button" class="slot ${s.available?'':'x'}" data-h="${s.hour}">${s.label}</button>`).join('');
+function cnt(d){const day=data.find(x=>x.date===d);if(!day)return;const n=day.slots.filter(s=>s.available).length,dt=new Date(d+'T12:00:00Z'),e=$('left');e.hidden=!n;e.textContent='⏱ Only '+n+' window'+(n==1?'':'s')+' left on '+['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][dt.getUTCDay()]+', '+MN[dt.getUTCMonth()]+' '+dt.getUTCDate()}
+function pickDay(d){selDate=d;cnt(d);selSlot=null;renderDays();const day=data.find(x=>x.date===d);$('slots').innerHTML=day.slots.map(s=>`<button type="button" class="slot ${s.available?'':'x'}" data-h="${s.hour}">${s.label}</button>`).join('');
  document.querySelectorAll('.slot').forEach(b=>b.onclick=()=>{selSlot=+b.dataset.h;document.querySelectorAll('.slot').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');upd();if(window.innerWidth<700)$('f').scrollIntoView({behavior:'smooth',block:'start'})});upd()}
 function labelOf(d,h){const dt=new Date(d+'T12:00:00Z');const f=x=>x%12||12,a=x=>x>=12?'PM':'AM';return `${['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][dt.getUTCDay()]}, ${MN[dt.getUTCMonth()]} ${dt.getUTCDate()} · ${f(h)}${a(h)===a(h+2)?'':' '+a(h)}–${f(h+2)} ${a(h+2)}`}
 function upd(){const s=$('sum');if(selDate&&selSlot!=null){s.hidden=false;s.textContent='📅 '+labelOf(selDate,selSlot)}else s.hidden=true;$('go').disabled=!(selDate&&selSlot!=null)}
