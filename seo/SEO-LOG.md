@@ -129,3 +129,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Competitor gap: planooverhead has a dedicated city page for each of Richardson/Frisco ("garage doors <city> texas"); Stability already has all 15. Gate-opener queries show few real gate-company sites for Allen (directories + GBP listings) -> gate pages are the best opening.
 - Backlog: local content for frisco, mckinney, carrollton, richardson (Wed); HOA gates blog; dfw page thin; emergency page nav link.
 - Needs Danny: Search Console verify + sitemap + request indexing (still open, top priority).
+
+## 2026-12-12 (Sat, GBP support)
+- Health check: all indexable pages pass; only script false positive is a Facebook pixel noscript img (no alt) sitewide. sitemap.xml + robots.txt present. No site edits today.
+- seo/GBP-DRAFTS.md: batch 2 added (2 posts, 3 Q&As, 2 review replies), site-stated facts only.
+- Rankings (standard): garage door repair Murphy TX; gate repair McKinney TX; brand query stabilitygaragedoors.com. Site NOT seen in any. Murphy: Angi, planooverhead (many pages), pages.dev spam sites, Porch. McKinney gates: Angi, BBB, Thumbtack, MapQuest, HomeAdvisor. Brand query: unrelated sites -> still looks unindexed.
+- Needs Danny: Search Console verify + sitemap + request indexing (still open).
+- Next (Sun): health check + weekly summary.

@@ -21,3 +21,25 @@ Button: Learn more -> https://stabilitygaragedoors.com/gate-repair.html
 - 3 stars: "Thank you for the honest feedback, [Name]. We'd like to understand what could have been better. Please call (945) 360-1274 so we can follow up."
 - 1-2 stars: "We're sorry your experience fell short, [Name]. Please call (945) 360-1274 or email stabilitygaragedoors@gmail.com so we can make it right."
 Keep replies free of job details; reply within 48h.
+
+---
+# GBP drafts batch 2 — 2026-12-12 (ready to paste)
+Same rule: only site-stated facts. Add a real job photo to each post. Phone: (945) 360-1274.
+
+## 2 new posts
+**Post 3 (Update, freeze/holiday)**
+Heading out for the holidays? Check your garage door first. If it jerks, shakes or won't close all the way, don't wait for a cold snap to make it worse. Stability Garage Doors is licensed & insured, with free estimates and 24/7 emergency service in Dallas-Fort Worth and Orlando. Call (945) 360-1274.
+Button: Call now
+
+**Post 4 (Offer, maintenance)**
+Our $69 maintenance tune-up helps catch worn springs, cables and rollers before they fail. Serving Plano, Frisco, McKinney, Allen, Dallas and nearby cities. Details: https://stabilitygaragedoors.com/maintenance.html or call (945) 360-1274.
+Button: Learn more -> https://stabilitygaragedoors.com/maintenance.html
+
+## 3 more Q&As
+1. **Do you repair garage door openers?** Yes. We repair and replace openers; call (945) 360-1274 to describe the problem. Details: https://stabilitygaragedoors.com/opener-repair.html
+2. **Do you repair electric and sliding gates?** Yes. We repair gate motors, openers and swing/sliding gates. See https://stabilitygaragedoors.com/gate-repair.html
+3. **Are you licensed and insured?** Yes, Stability Garage Doors is licensed & insured.
+
+## More review replies
+- Emergency call: "Thank you, [Name]. We're glad we could help when you needed it. We're here 24/7 at (945) 360-1274."
+- Gate job: "Thanks, [Name]! Happy your gate in [City] is working again. Call us anytime at (945) 360-1274."
