@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stability Garage Door Academy by Danny | 1-on-1 Garage Door Technician Training | Dallas TX &amp; Pembroke Pines FL</title>
+<meta name="description" content="Private 1-on-1 garage door repair training in Dallas, TX and Pembroke Pines, FL. Five days, hands on the door: springs, openers, off-track doors, rollers and more. Book a free call.">
+<link rel="icon" href="favicon.png" type="image/png"><meta name="theme-color" content="#0B1F4B">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TCGLC87QP4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-TCGLC87QP4');</script>
+<style>
+  :root{
+    --ink:#071435; --panel:#0B1F4B; --line:#1d3266; --steel:#9fb0d0;
+    --paper:#f4f6fa; --accent:#e8631a; --accent-ink:#ffffff; --ok:#3ecf8e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Barlow",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    background:var(--ink);color:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+    text-transform:uppercase;letter-spacing:.01em;line-height:1.02;font-weight:800}
+  h1{font-size:clamp(2.5rem,9vw,5rem)}
+  h2{font-size:clamp(1.8rem,5.5vw,2.8rem);margin-bottom:18px}
+  h3{font-size:1.15rem;letter-spacing:.04em}
+  p{color:#d5d9db}
+  .tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--accent);border:1px solid var(--accent);padding:5px 10px;border-radius:2px;margin-bottom:18px}
+  .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;
+    text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:16px 26px;border-radius:3px;
+    font-size:1rem;border:0;cursor:pointer;transition:transform .12s ease,filter .12s ease}
+  .btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+  .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+  header{position:sticky;top:0;z-index:10;background:rgba(7,20,53,.94);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+  .brand{font-weight:800;text-transform:uppercase;letter-spacing:.05em;font-size:.9rem;line-height:1.15}
+  .brand small{display:block;color:var(--steel);font-weight:600;letter-spacing:.14em;font-size:.62rem}
+  header .btn{padding:10px 14px;font-size:.78rem;white-space:nowrap}
+
+  .hero{position:relative;padding:64px 0 56px;overflow:hidden;border-bottom:1px solid var(--line)}
+  /* garage-door panel lines */
+  .hero::before{content:"";position:absolute;inset:0;
+    background:repeating-linear-gradient(to bottom,transparent 0 118px,rgba(255,255,255,.045) 118px 120px);
+    pointer-events:none}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;
+    background:repeating-linear-gradient(135deg,var(--accent) 0 14px,#111 14px 28px)}
+  .hero .wrap{position:relative}
+  .hero h1 span{color:var(--accent)}
+  .hero p.lead{font-size:1.12rem;max-width:620px;margin:20px 0 28px}
+  .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);
+    border:1px solid var(--line);margin-top:40px;max-width:720px}
+  .facts div{background:var(--panel);padding:16px}
+  .facts b{display:block;font-size:1.5rem;font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:800;color:#fff}
+  .facts span{font-size:.78rem;color:var(--steel);text-transform:uppercase;letter-spacing:.1em}
+
+  section{padding:60px 0;border-bottom:1px solid var(--line)}
+  .grid{display:grid;gap:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:20px}
+  .card h3{margin-bottom:8px;color:#fff}
+  .card p{font-size:.95rem}
+  .days{counter-reset:d}
+  .day{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+  .day:last-child{border-bottom:1px solid var(--line)}
+  .day::before{counter-increment:d;content:"0" counter(d);font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+    font-weight:800;font-size:2.2rem;color:var(--accent);line-height:1}
+  .day h3{margin-bottom:4px;color:#fff}
+  ul.check{list-style:none}
+  ul.check li{padding:10px 0 10px 30px;position:relative;border-bottom:1px dashed var(--line);color:#e4e6e7}
+  ul.check li::before{content:"";position:absolute;left:2px;top:17px;width:14px;height:7px;
+    border-left:3px solid var(--ok);border-bottom:3px solid var(--ok);transform:rotate(-45deg)}
+  .light{background:var(--paper);color:var(--ink)}
+  .light p{color:#39444a}
+  .light h2{color:var(--ink)}
+
+  #book .box{background:#fff;border-radius:6px;overflow:hidden;border:1px solid #d9d5cc;min-height:120px}
+  .hours{display:grid;gap:1px;background:#d9d5cc;border:1px solid #d9d5cc;border-radius:4px;overflow:hidden;margin:20px 0}
+  .hours div{background:#fff;display:flex;justify-content:space-between;padding:12px 14px;font-size:.95rem}
+  .hours .off{color:#9a9a9a}
+  .pending{padding:28px 20px;text-align:center;color:#39444a}
+
+  details{border-top:1px solid var(--line);padding:16px 0}
+  details:last-of-type{border-bottom:1px solid var(--line)}
+  summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+  summary::after{content:"+";color:var(--accent);font-weight:800}
+  details[open] summary::after{content:"–"}
+  details p{margin-top:10px;font-size:.95rem}
+  footer{padding:32px 0 48px;font-size:.78rem;color:var(--steel)}
+  footer p{color:var(--steel);margin-bottom:8px}
+
+  @media(min-width:760px){
+    .facts{grid-template-columns:repeat(4,1fr)}
+    .grid.c3{grid-template-columns:repeat(3,1fr)}
+    .grid.c2{grid-template-columns:repeat(2,1fr)}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+    .brand{font-size:1rem}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">Stability Garage Door Academy<small>by Danny · Texas &amp; Florida</small></div>
+    <a class="btn" href="#book">Book a call</a>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <span class="tag">Private 1-on-1 training · Texas &amp; Florida</span>
+    <h1>Learn the whole garage door trade. <span>One on one.</span> In five days.</h1>
+    <p class="lead">This is not a class. It's you and Danny, five days, hands on a real door. You replace and repair everything on it yourself, again and again, until you can do it on your own.</p>
+    <a class="btn" href="#book">Book a free 30-minute call</a>
+    <div class="facts">
+      <div><b>5 days</b><span>In person</span></div>
+      <div><b>1 on 1</b><span>Not a group</span></div>
+      <div><b>Hands-on</b><span>Every repair</span></div>
+      <div><b>24/7</b><span>Support after</span></div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <span class="tag">Who it's for</span>
+    <h2>Built for people who want a real trade</h2>
+    <div class="grid c3">
+      <div class="card"><h3>Handymen &amp; trades</h3><p>You already have a truck, tools and customers. Add garage doors as a service you can sell with confidence.</p></div>
+      <div class="card"><h3>Career changers</h3><p>You want a skilled trade you can learn fast and practice anywhere in the country. No experience needed.</p></div>
+      <div class="card"><h3>Company owners</h3><p>You hired a new tech and need them job-ready. Send them for a week instead of training them on your customers.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="tag">What you learn</span>
+    <h2>Everything on a garage door</h2>
+    <p style="max-width:640px;margin-bottom:24px">You don't watch. You do each repair with your own hands, as many times as it takes.</p>
+    <div class="grid c2">
+      <div class="card"><h3>Springs</h3><p>Measure, replace, wind and balance. The repair you'll do most.</p></div>
+      <div class="card"><h3>Openers</h3><p>Install, replace and troubleshoot garage door openers.</p></div>
+      <div class="card"><h3>Off-track doors</h3><p>Get a door safely back on its tracks and find out why it came off.</p></div>
+      <div class="card"><h3>Rollers</h3><p>Replace worn rollers so the door runs smooth and quiet.</p></div>
+    </div>
+    <p style="margin-top:18px">Plus every other repair and replacement a garage door needs today.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <span class="tag">How it works</span>
+      <h2>Five days. Just you and Danny.</h2>
+      <p>No sharing the door with other students and no waiting your turn. The whole week moves at your pace.</p>
+    </div>
+    <ul class="check">
+      <li>Private 1-on-1 training, not a group class</li>
+      <li>Five full days of hands-on practice on a real door</li>
+      <li>You repeat every repair until you can do it on your own</li>
+      <li>After training, reach Danny 24/7 with any question</li>
+      <li>Still stuck on a job three months later? He still answers</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="tag">Locations</span>
+    <h2>Two places to train</h2>
+    <div class="grid c2">
+      <div class="card"><h3>Dallas, Texas</h3><p>Train in the Dallas area. Pick this one on your call if Texas is closer for you.</p></div>
+      <div class="card"><h3>Pembroke Pines, Florida</h3><p>Train in South Florida. Same five days, same 1-on-1 format.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="book">
+  <div class="wrap two">
+    <div>
+      <span class="tag">Free call · Google Meet</span>
+      <h2>Pick a time. Talk to Danny.</h2>
+      <p>A 30-minute video call. Ask anything about the training, the dates and the cost, and see if it's the right fit for you. No pressure.</p>
+      <div class="hours" aria-label="Call availability, Central Time">
+        <div><span>Sunday – Thursday</span><b>5:00 – 9:00 PM</b></div>
+        <div class="off"><span>Friday</span><span>Closed</span></div>
+        <div><span>Saturday</span><b>6:00 – 9:00 PM</b></div>
+      </div>
+      <p style="font-size:.82rem">All times Central (Dallas time). Your calendar invite includes the Google Meet link.</p>
+    </div>
+    <div class="box">
+      <div id="calendly"></div>
+      <div class="pending" id="pending">
+        <h3 style="color:#071435;margin-bottom:8px">Booking calendar</h3>
+        <p>The scheduling calendar loads here.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="tag">Questions</span>
+    <h2>Before you book</h2>
+    <details><summary>Is this a group class?</summary><p>No. It's private, one student at a time. All five days are just you and Danny.</p></details>
+    <details><summary>Do I need experience?</summary><p>No. The training starts from the basics. If you already work in a trade, you'll simply move faster.</p></details>
+    <details><summary>Where is it?</summary><p>You choose: Dallas, Texas or Pembroke Pines, Florida. You'll get the exact address when you enroll. Travel and lodging are on you.</p></details>
+    <details><summary>How much does it cost?</summary><p>Pricing and upcoming dates are covered on the call, so we can first check it's a fit for your situation.</p></details>
+    <details><summary>Do I need a license to do this work?</summary><p>Rules are different in every state. Check your state and city requirements before you start taking jobs.</p></details>
+    <details><summary>Will I make money after?</summary><p>That depends on you. You leave with the skills. We don't promise income.</p></details>
+    <p style="margin-top:32px"><a class="btn" href="#book">Book a free call</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Stability Garage Door Academy by Danny · Dallas, Texas · Pembroke Pines, Florida</p>
+    <p>Garage door springs and cables are under high tension and can cause serious injury. Training is supervised and safety equipment is required. No income or employment is guaranteed. Results depend on your own effort, location and local regulations.</p>
+  </div>
+</footer>
+
+<script>
+/* ===== SETTINGS: fill these two in ===== */
+var CALENDLY_URL = "";   // e.g. "https://calendly.com/YOUR-NAME/30min"
+var META_PIXEL_ID = "";  // e.g. "123456789012345"
+/* ====================================== */
+
+function track(name){ if (window.fbq) fbq('track', name); }
+
+if (META_PIXEL_ID) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', META_PIXEL_ID); fbq('track', 'PageView');
+}
+
+if (CALENDLY_URL) {
+  var s = document.createElement('script');
+  s.src = 'https://assets.calendly.com/assets/external/widget.js';
+  s.async = true;
+  s.onload = function(){
+    document.getElementById('pending').style.display = 'none';
+    var el = document.getElementById('calendly');
+    el.style.minWidth = '300px'; el.style.height = '700px';
+    Calendly.initInlineWidget({ url: CALENDLY_URL + '?hide_gdpr_banner=1', parentElement: el });
+  };
+  document.head.appendChild(s);
+}
+
+/* Fire Meta "Schedule" when a call is actually booked */
+window.addEventListener('message', function(e){
+  if (e.origin === 'https://calendly.com' && e.data && e.data.event === 'calendly.event_scheduled') {
+    track('Schedule');
+  }
+});
+</script>
+</body>
+</html>
