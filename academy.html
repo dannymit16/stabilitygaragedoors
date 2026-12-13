@@ -79,7 +79,20 @@
   .hours{display:grid;gap:1px;background:#d9d5cc;border:1px solid #d9d5cc;border-radius:4px;overflow:hidden;margin:20px 0}
   .hours div{background:#fff;display:flex;justify-content:space-between;padding:12px 14px;font-size:.95rem}
   .hours .off{color:#9a9a9a}
-  .pending{padding:28px 20px;text-align:center;color:#39444a}
+  #lead{padding:22px 20px 24px;color:#142033}
+  #lead h3,.step2{color:#071435;font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:800;
+    text-transform:uppercase;letter-spacing:.04em;font-size:1.15rem;margin-bottom:14px}
+  .step2{padding:18px 20px 0;margin:0}
+  #lead label{display:block;font-size:.82rem;font-weight:700;margin:12px 0 5px;color:#142033}
+  #lead input[type=text],#lead input[type=tel],#lead select{width:100%;font:inherit;font-size:1rem;padding:13px 12px;
+    border:1.5px solid #c9d0de;border-radius:4px;background:#fff;color:#142033}
+  #lead input:focus,#lead select:focus{outline:3px solid rgba(232,99,26,.35);border-color:var(--accent)}
+  #lead .btn{width:100%;margin-top:18px}
+  #lead .btn[disabled]{opacity:.6;cursor:default}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  .err{color:#b3261e !important;font-size:.88rem;margin-top:10px}
+  .fine{font-size:.8rem;color:#5a6478 !important;margin-top:10px;text-align:center}
+  #cal-wrap .fine{padding:0 20px 16px}
 
   details{border-top:1px solid var(--line);padding:16px 0}
   details:last-of-type{border-bottom:1px solid var(--line)}
@@ -194,10 +207,27 @@
       <p style="font-size:.82rem">All times Central (Dallas time). Your calendar invite includes the Google Meet link.</p>
     </div>
     <div class="box">
-      <div id="calendly"></div>
-      <div class="pending" id="pending">
-        <h3 style="color:#071435;margin-bottom:8px">Booking calendar</h3>
-        <p>The scheduling calendar loads here.</p>
+      <form id="lead" novalidate>
+        <h3>Step 1 of 2 · Your details</h3>
+        <label for="l-name">Full name</label>
+        <input id="l-name" name="name" type="text" autocomplete="name" required>
+        <label for="l-phone">Mobile phone</label>
+        <input id="l-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
+        <label for="l-loc">Where would you train?</label>
+        <select id="l-loc" name="location">
+          <option>Dallas, Texas</option>
+          <option>Pembroke Pines, Florida</option>
+          <option>Not sure yet</option>
+        </select>
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="err" id="l-err" role="alert" hidden>Please enter your name and a valid phone number.</p>
+        <button class="btn" id="l-go" type="submit">See available times</button>
+        <p class="fine">Next step: pick a day and time for your call.</p>
+      </form>
+      <div id="cal-wrap" hidden>
+        <p class="step2">Step 2 of 2 · Pick a time</p>
+        <div id="calendly"></div>
+        <p class="fine" id="cal-fallback" hidden>Calendar not loading? <a id="cal-link" href="#" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
       </div>
     </div>
   </div>
@@ -226,12 +256,14 @@
 </footer>
 
 <script>
-/* ===== SETTINGS: fill these two in ===== */
-var CALENDLY_URL = "";   // e.g. "https://calendly.com/YOUR-NAME/30min"
-var META_PIXEL_ID = "";  // e.g. "123456789012345"
-/* ====================================== */
+/* ===== SETTINGS ===== */
+var CALENDLY_URL = "https://calendly.com/stabilitygaragedoors/30min";
+var LEAD_API = "https://fuvneveypgdggoaxhekn.supabase.co/functions/v1/academy-lead";
+var META_PIXEL_ID = "";  // academy pixel goes here once it exists
+/* ==================== */
 
-function track(name){ if (window.fbq) fbq('track', name); }
+function track(name){ try{ if (window.fbq) fbq('track', name); }catch(_){} }
+function ga(name){ try{ gtag('event', name, {event_category:'academy'}); }catch(_){} }
 
 if (META_PIXEL_ID) {
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -242,23 +274,50 @@ if (META_PIXEL_ID) {
   fbq('init', META_PIXEL_ID); fbq('track', 'PageView');
 }
 
-if (CALENDLY_URL) {
-  var s = document.createElement('script');
-  s.src = 'https://assets.calendly.com/assets/external/widget.js';
-  s.async = true;
-  s.onload = function(){
-    document.getElementById('pending').style.display = 'none';
-    var el = document.getElementById('calendly');
-    el.style.minWidth = '300px'; el.style.height = '700px';
-    Calendly.initInlineWidget({ url: CALENDLY_URL + '?hide_gdpr_banner=1', parentElement: el });
-  };
-  document.head.appendChild(s);
+var qs = new URLSearchParams(location.search), source = {};
+['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','ad_id','adset_id','campaign_id']
+  .forEach(function(k){ if (qs.get(k)) source[k] = qs.get(k); });
+
+var lead = null, bookedSent = false;
+function send(type){
+  if (!lead) return Promise.resolve();
+  return fetch(LEAD_API, {method:'POST', keepalive:true, headers:{'content-type':'application/json'},
+    body: JSON.stringify({type:type, name:lead.name, phone:lead.phone, location:lead.location, website:lead.website, source:source})
+  }).catch(function(){});
 }
 
-/* Fire Meta "Schedule" when a call is actually booked */
+function showCalendar(){
+  document.getElementById('lead').hidden = true;
+  document.getElementById('cal-wrap').hidden = false;
+  var url = CALENDLY_URL + '?hide_gdpr_banner=1&name=' + encodeURIComponent(lead.name);
+  document.getElementById('cal-link').href = url;
+  var el = document.getElementById('calendly');
+  el.style.minWidth = '300px'; el.style.height = '700px';
+  var s = document.createElement('script');
+  s.src = 'https://assets.calendly.com/assets/external/widget.js'; s.async = true;
+  s.onload = function(){ Calendly.initInlineWidget({ url: url, parentElement: el }); };
+  s.onerror = function(){ el.style.height = '0'; document.getElementById('cal-fallback').hidden = false; };
+  document.head.appendChild(s);
+  setTimeout(function(){ if (!el.querySelector('iframe')) document.getElementById('cal-fallback').hidden = false; }, 6000);
+  document.getElementById('book').scrollIntoView({block:'start'});
+}
+
+document.getElementById('lead').addEventListener('submit', function(e){
+  e.preventDefault();
+  var f = e.target, err = document.getElementById('l-err'), go = document.getElementById('l-go');
+  var name = f.name.value.trim(), digits = f.phone.value.replace(/\D/g,'');
+  if (name.length < 2 || digits.length < 10 || digits.length > 15) { err.hidden = false; return; }
+  err.hidden = true; go.disabled = true; go.textContent = 'Loading times…';
+  lead = {name:name, phone:f.phone.value.trim(), location:f.location.value, website:f.website.value};
+  track('Lead'); ga('generate_lead');
+  send('lead');           // goes to WhatsApp right away, even if they never pick a time
+  showCalendar();
+});
+
+/* A call was actually booked in Calendly */
 window.addEventListener('message', function(e){
-  if (e.origin === 'https://calendly.com' && e.data && e.data.event === 'calendly.event_scheduled') {
-    track('Schedule');
+  if (e.origin === 'https://calendly.com' && e.data && e.data.event === 'calendly.event_scheduled' && !bookedSent) {
+    bookedSent = true; send('booked'); track('Schedule'); ga('academy_call_booked');
   }
 });
 </script>
