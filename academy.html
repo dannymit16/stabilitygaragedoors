@@ -71,6 +71,11 @@
   ul.check li{padding:10px 0 10px 30px;position:relative;border-bottom:1px dashed var(--line);color:#e4e6e7}
   ul.check li::before{content:"";position:absolute;left:2px;top:17px;width:14px;height:7px;
     border-left:3px solid var(--ok);border-bottom:3px solid var(--ok);transform:rotate(-45deg)}
+  .portrait{width:100%;max-width:420px;height:auto;border-radius:4px;border:1px solid var(--line);display:block;margin-bottom:24px}
+  .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  .gallery figure{position:relative;border-radius:4px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+  .gallery img{display:block;width:100%;height:auto}
+  .gallery figcaption{font-size:.8rem;font-weight:600;padding:8px 10px;color:#e4e6e7}
   .light{background:var(--paper);color:var(--ink)}
   .light p{color:#39444a}
   .light h2{color:var(--ink)}
@@ -108,6 +113,8 @@
     .facts{grid-template-columns:repeat(4,1fr)}
     .grid.c3{grid-template-columns:repeat(3,1fr)}
     .grid.c2{grid-template-columns:repeat(2,1fr)}
+    .gallery{grid-template-columns:repeat(3,1fr)}
+    .portrait{margin-bottom:0}
     .two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
     .brand{font-size:1rem}
   }
@@ -143,6 +150,33 @@
     </div>
   </div>
 </div>
+
+<section>
+  <div class="wrap two">
+    <img class="portrait" src="images/academy/danny.webp" width="800" height="1001" loading="lazy" alt="Danny, owner of Stability Garage Doors, standing next to his work truck">
+    <div>
+      <span class="tag">Your instructor</span>
+      <h2>Learn from Danny</h2>
+      <p>Danny runs Stability Garage Doors and is out on service calls across Dallas–Fort Worth every week. Everything he teaches comes from the jobs he does himself: broken springs, dead openers, doors off the track.</p>
+      <p style="margin-top:12px">For five days you work next to him, one on one.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="tag">Real jobs</span>
+    <h2>The work you'll learn to do</h2>
+    <div class="gallery">
+      <figure><img src="images/academy/job-cable-drum.webp" width="800" height="800" loading="lazy" alt="Danny working on a garage door cable drum"><figcaption>Cables and drums</figcaption></figure>
+      <figure><img src="images/academy/job-opener-install.webp" width="800" height="800" loading="lazy" alt="Danny on a ladder installing a garage door opener"><figcaption>Opener install</figcaption></figure>
+      <figure><img src="images/academy/job-new-spring.webp" width="800" height="800" loading="lazy" alt="A new torsion spring installed above a garage door"><figcaption>New torsion spring</figcaption></figure>
+      <figure><img src="images/academy/job-broken-springs.webp" width="800" height="800" loading="lazy" alt="Two broken torsion springs removed from a garage door"><figcaption>Broken springs, replaced</figcaption></figure>
+      <figure><img src="images/academy/job-new-opener.webp" width="800" height="800" loading="lazy" alt="A newly installed garage door opener on a ceiling"><figcaption>New opener, wired</figcaption></figure>
+      <figure><img src="images/academy/job-smart-opener.webp" width="800" height="800" loading="lazy" alt="A smart garage door opener with a built-in camera"><figcaption>Smart opener with camera</figcaption></figure>
+    </div>
+  </div>
+</section>
 
 <section>
   <div class="wrap">
