@@ -268,7 +268,7 @@
 /* ===== SETTINGS ===== */
 var CALENDLY_URL = "https://calendly.com/stabilitygaragedoors/30min";
 var LEAD_API = "https://fuvneveypgdggoaxhekn.supabase.co/functions/v1/academy-lead";
-var META_PIXEL_ID = "";  // academy pixel goes here once it exists
+var META_PIXEL_ID = "1789557308814614";  // Stability Garage Door Academy pixel (separate from the service pixel)
 /* ==================== */
 
 function track(name){ try{ if (window.fbq) fbq('track', name); }catch(_){} }
@@ -310,7 +310,9 @@ window.addEventListener('message', function(e){
   if (e.data.event === 'calendly.event_scheduled' && !bookedSent) {
     bookedSent = true; track('Schedule'); ga('academy_call_booked');
     fetch(LEAD_API, {method:'POST', keepalive:true, headers:{'content-type':'application/json'},
-      body: JSON.stringify({type:'booked', source:source})}).catch(function(){});
+      body: JSON.stringify({type:'booked', source:source,
+        event_uri: (e.data.payload && e.data.payload.event && e.data.payload.event.uri) || '',
+        invitee_uri: (e.data.payload && e.data.payload.invitee && e.data.payload.invitee.uri) || ''})}).catch(function(){});
   }
 });
 </script>
