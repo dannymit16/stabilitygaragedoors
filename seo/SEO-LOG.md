@@ -141,3 +141,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (12 queries, extended/standard): site NOT seen in any, brand query returns unrelated sites (still unindexed). Details in COMPETITOR-INTEL.md.
 - Shipped: local guide section + 3 FAQs (FAQPage) on frisco.html and mesquite.html; new blog-gate-hoa-community-gates.html (Article+FAQPage), blog-gate.html card, link from gate-repair.html, sitemap.
 - Needs Danny: Search Console verify + sitemap + request indexing (top priority, still open).
+
+## 2026-12-13 (Sun, health check + week summary, daily run)
+- Health check: 73/76 pass; only book, schedule, privacy-policy fail (all intentionally noindex, not in sitemap). No site edits today.
+- Rankings (standard): garage door repair Plano TX; brand query stabilitygaragedoors.com. Site NOT seen in either; brand query returned unrelated sites -> still looks unindexed. Plano: Angi, Plano Overhead, HomeAdvisor, HomeGuide, Precision Door.
+- Week summary (Dec 7-13): CWV image recompress; hail blog + HOA gates blog; gates.html grid bug fixed; allen/frisco/mesquite local sections; gate-repair city linking from 7 gate blogs; GBP drafts batch 2.
+- Needs Danny: Search Console verify + sitemap + request indexing (top priority, still open).
+- Next (Mon): technical/CWV + internal linking; backlog: emergency page nav link, dfw page thin, mckinney local section.
