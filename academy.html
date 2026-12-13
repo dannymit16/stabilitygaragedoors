@@ -22,11 +22,11 @@
   .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
   h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
     text-transform:uppercase;letter-spacing:.01em;line-height:1.02;font-weight:800}
-  h1{font-size:clamp(2.5rem,9vw,5rem)}
+  h1{font-size:clamp(2.1rem,7.6vw,4.4rem)}
   h2{font-size:clamp(1.8rem,5.5vw,2.8rem);margin-bottom:18px}
   h3{font-size:1.15rem;letter-spacing:.04em}
   p{color:#d5d9db}
-  .tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  .tag{display:inline-block;max-width:100%;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
     color:var(--accent);border:1px solid var(--accent);padding:5px 10px;border-radius:2px;margin-bottom:18px}
   .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;
     text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:16px 26px;border-radius:3px;
@@ -40,7 +40,7 @@
   .brand small{display:block;color:var(--steel);font-weight:600;letter-spacing:.14em;font-size:.62rem}
   header .btn{padding:10px 14px;font-size:.78rem;white-space:nowrap}
 
-  .hero{position:relative;padding:64px 0 56px;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero{position:relative;padding:30px 0 56px;overflow:hidden;border-bottom:1px solid var(--line)}
   /* garage-door panel lines */
   .hero::before{content:"";position:absolute;inset:0;
     background:repeating-linear-gradient(to bottom,transparent 0 118px,rgba(255,255,255,.045) 118px 120px);
@@ -49,7 +49,7 @@
     background:repeating-linear-gradient(135deg,var(--accent) 0 14px,#111 14px 28px)}
   .hero .wrap{position:relative}
   .hero h1 span{color:var(--accent)}
-  .hero p.lead{font-size:1.12rem;max-width:620px;margin:20px 0 28px}
+  .hero p.lead{font-size:1.05rem;max-width:620px;margin:14px 0 20px}
   .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);
     border:1px solid var(--line);margin-top:40px;max-width:720px}
   .facts div{background:var(--panel);padding:16px}
@@ -75,14 +75,15 @@
   .light p{color:#39444a}
   .light h2{color:var(--ink)}
 
-  #book .box{background:#fff;border-radius:6px;overflow:hidden;border:1px solid #d9d5cc;min-height:120px}
+  .box{background:#fff;border-radius:6px;overflow:hidden;border:1px solid #d9d5cc;min-height:120px;max-width:720px;scroll-margin-top:70px}
   .hours{display:grid;gap:1px;background:#d9d5cc;border:1px solid #d9d5cc;border-radius:4px;overflow:hidden;margin:20px 0}
   .hours div{background:#fff;display:flex;justify-content:space-between;padding:12px 14px;font-size:.95rem}
   .hours .off{color:#9a9a9a}
   #lead{padding:22px 20px 24px;color:#142033}
   #lead h3,.step2{color:#071435;font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:800;
     text-transform:uppercase;letter-spacing:.04em;font-size:1.15rem;margin-bottom:14px}
-  .step2{padding:18px 20px 0;margin:0}
+  .step2{padding:16px 20px 0;margin:0}
+  .box .fine{padding:0 20px 14px}
   #lead label{display:block;font-size:.82rem;font-weight:700;margin:12px 0 5px;color:#142033}
   #lead input[type=text],#lead input[type=tel],#lead select{width:100%;font:inherit;font-size:1rem;padding:13px 12px;
     border:1.5px solid #c9d0de;border-radius:4px;background:#fff;color:#142033}
@@ -127,8 +128,13 @@
   <div class="wrap">
     <span class="tag">Private 1-on-1 training · Texas &amp; Florida</span>
     <h1>Learn the whole garage door trade. <span>One on one.</span> In five days.</h1>
-    <p class="lead">This is not a class. It's you and Danny, five days, hands on a real door. You replace and repair everything on it yourself, again and again, until you can do it on your own.</p>
-    <a class="btn" href="#book">Book a free 30-minute call</a>
+    <p class="lead">Private training with Danny, five days, hands on a real door. Book a free call to see dates and pricing.</p>
+    <div class="box" id="book">
+      <p class="step2">Pick a day and time for your free call</p>
+      <div id="calendly"></div>
+      <p class="fine" id="cal-fallback" hidden>Calendar not loading? <a id="cal-link" href="#" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+      <p class="fine">30-minute Google Meet call with Danny · Times shown in your time zone</p>
+    </div>
     <div class="facts">
       <div><b>5 days</b><span>In person</span></div>
       <div><b>1 on 1</b><span>Not a group</span></div>
@@ -193,46 +199,6 @@
   </div>
 </section>
 
-<section class="light" id="book">
-  <div class="wrap two">
-    <div>
-      <span class="tag">Free call · Google Meet</span>
-      <h2>Pick a time. Talk to Danny.</h2>
-      <p>A 30-minute video call. Ask anything about the training, the dates and the cost, and see if it's the right fit for you. No pressure.</p>
-      <div class="hours" aria-label="Call availability, Central Time">
-        <div><span>Sunday – Thursday</span><b>5:00 – 9:00 PM</b></div>
-        <div class="off"><span>Friday</span><span>Closed</span></div>
-        <div><span>Saturday</span><b>6:00 – 9:00 PM</b></div>
-      </div>
-      <p style="font-size:.82rem">All times Central (Dallas time). Your calendar invite includes the Google Meet link.</p>
-    </div>
-    <div class="box">
-      <form id="lead" novalidate>
-        <h3>Step 1 of 2 · Your details</h3>
-        <label for="l-name">Full name</label>
-        <input id="l-name" name="name" type="text" autocomplete="name" required>
-        <label for="l-phone">Mobile phone</label>
-        <input id="l-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
-        <label for="l-loc">Where would you train?</label>
-        <select id="l-loc" name="location">
-          <option>Dallas, Texas</option>
-          <option>Pembroke Pines, Florida</option>
-          <option>Not sure yet</option>
-        </select>
-        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <p class="err" id="l-err" role="alert" hidden>Please enter your name and a valid phone number.</p>
-        <button class="btn" id="l-go" type="submit">See available times</button>
-        <p class="fine">Next step: pick a day and time for your call.</p>
-      </form>
-      <div id="cal-wrap" hidden>
-        <p class="step2">Step 2 of 2 · Pick a time</p>
-        <div id="calendly"></div>
-        <p class="fine" id="cal-fallback" hidden>Calendar not loading? <a id="cal-link" href="#" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section>
   <div class="wrap">
     <span class="tag">Questions</span>
@@ -278,46 +244,30 @@ var qs = new URLSearchParams(location.search), source = {};
 ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','ad_id','adset_id','campaign_id']
   .forEach(function(k){ if (qs.get(k)) source[k] = qs.get(k); });
 
-var lead = null, bookedSent = false;
-function send(type){
-  if (!lead) return Promise.resolve();
-  return fetch(LEAD_API, {method:'POST', keepalive:true, headers:{'content-type':'application/json'},
-    body: JSON.stringify({type:type, name:lead.name, phone:lead.phone, location:lead.location, website:lead.website, source:source})
-  }).catch(function(){});
-}
+var bookedSent = false;
 
-function showCalendar(){
-  document.getElementById('lead').hidden = true;
-  document.getElementById('cal-wrap').hidden = false;
-  var url = CALENDLY_URL + '?hide_gdpr_banner=1&name=' + encodeURIComponent(lead.name);
-  document.getElementById('cal-link').href = url;
+(function(){
+  var url = CALENDLY_URL + '?hide_gdpr_banner=1&hide_event_type_details=1&primary_color=e8631a';
+  document.getElementById('cal-link').href = CALENDLY_URL;
   var el = document.getElementById('calendly');
-  el.style.minWidth = '300px'; el.style.height = '700px';
-  var s = document.createElement('script');
-  s.src = 'https://assets.calendly.com/assets/external/widget.js'; s.async = true;
-  s.onload = function(){ Calendly.initInlineWidget({ url: url, parentElement: el }); };
-  s.onerror = function(){ el.style.height = '0'; document.getElementById('cal-fallback').hidden = false; };
-  document.head.appendChild(s);
+  el.style.minWidth = '300px'; el.style.height = '660px';
+  var sc = document.createElement('script');
+  sc.src = 'https://assets.calendly.com/assets/external/widget.js'; sc.async = true;
+  sc.onload = function(){ Calendly.initInlineWidget({ url: url, parentElement: el, utm: {
+    utmSource: source.utm_source, utmMedium: source.utm_medium, utmCampaign: source.utm_campaign, utmContent: source.utm_content } }); };
+  sc.onerror = function(){ el.style.height = '0'; document.getElementById('cal-fallback').hidden = false; };
+  document.head.appendChild(sc);
   setTimeout(function(){ if (!el.querySelector('iframe')) document.getElementById('cal-fallback').hidden = false; }, 6000);
-  document.getElementById('book').scrollIntoView({block:'start'});
-}
+})();
 
-document.getElementById('lead').addEventListener('submit', function(e){
-  e.preventDefault();
-  var f = e.target, err = document.getElementById('l-err'), go = document.getElementById('l-go');
-  var name = f.name.value.trim(), digits = f.phone.value.replace(/\D/g,'');
-  if (name.length < 2 || digits.length < 10 || digits.length > 15) { err.hidden = false; return; }
-  err.hidden = true; go.disabled = true; go.textContent = 'Loading times…';
-  lead = {name:name, phone:f.phone.value.trim(), location:f.location.value, website:f.website.value};
-  track('Lead'); ga('generate_lead');
-  send('lead');           // goes to WhatsApp right away, even if they never pick a time
-  showCalendar();
-});
-
-/* A call was actually booked in Calendly */
+/* A call was actually booked in Calendly: tell WhatsApp + Meta */
 window.addEventListener('message', function(e){
-  if (e.origin === 'https://calendly.com' && e.data && e.data.event === 'calendly.event_scheduled' && !bookedSent) {
-    bookedSent = true; send('booked'); track('Schedule'); ga('academy_call_booked');
+  if (e.origin !== 'https://calendly.com' || !e.data || typeof e.data.event !== 'string') return;
+  if (e.data.event === 'calendly.date_and_time_selected') { track('Lead'); ga('academy_time_selected'); }
+  if (e.data.event === 'calendly.event_scheduled' && !bookedSent) {
+    bookedSent = true; track('Schedule'); ga('academy_call_booked');
+    fetch(LEAD_API, {method:'POST', keepalive:true, headers:{'content-type':'application/json'},
+      body: JSON.stringify({type:'booked', source:source})}).catch(function(){});
   }
 });
 </script>
