@@ -2,11 +2,54 @@
 Weekly file. Keep last 8 weeks + summary. Search tool returns ~10-16 unordered results, no exact positions, no map pack; "not seen" does not prove absence.
 
 ## Summary / what we learned
+- Week 3: 36 queries over 3 weeks, Stability never seen (brand query returns unrelated sites). Gate niche is low competition (directories + listings). Garage Tec (garagetec.org) is the closest door+gate competitor to watch.
 - Week 2: still not seen in 12 more queries (24 total, 0 seen). Small-city queries are dominated by directories and lead-gen clones, so a strong city page should be able to break in. Week-1 changes (FAQ/schema, emergency page, city titles) are too recent (days) to show movement; re-check in ~3 weeks.
 - Stability did not appear in any of the first-page results for 12 queries in week 1 (baseline). No ranking movement is measurable yet.
 - Note: garagedoorsjd.com (J.D Garage Door) is a South Florida (Broward/Palm Beach) company, not DFW. It is not a DFW competitor. Its site has no FAQ, blog, city pages or schema, so it is a weak benchmark.
 - Real DFW pattern: city/service pages from Plano Overhead Door (planooverhead.com), Precision Door (precisiondoor.net), repairgaragedoors.com, Veteran Garage Door, DFW Affordable Garage Door, Garage Tec, Welborn, Suburban, plus Angi/HomeAdvisor/Yelp/BBB directories.
 - Gate queries (Dallas, Frisco) are won by gate-specialist domains (shieldgaterepair, automaticgaterepairdallas, gaterepairdallas, metrogaterepairdallas, 4suregates, jjgates), plus mrhandyman and directories. Gate niche looks less competitive; Stability has 15 gate-repair-city pages.
+
+## Week of 2026-12-13 (week 3)
+### Rankings seen (Stability seen: no, in all 12; no positions or map pack from the tool)
+| query | top results seen |
+|---|---|
+| garage door repair Mesquite TX | precisiondoor, planooverhead, veterangaragedoor, tolbertgaragedoor, garagedoorsrepairmesquitetx.com, centurygaragedoorservice, goodgollygarage, repairgaragedoormesquite.com, trustygaragerepair, metrogaragedoor |
+| garage door repair Arlington TX | tolbertgaragedoor, samedaygaragedoor, unclebobs, americanoverhead, premiergaragedoortx, homesteadgaragedoor, garagetec (door+gate), supremegaragedoortx, easygaragedoorrepair |
+| garage door repair Garland TX | planooverhead, repairgaragedoors.com, repairgaragedoorgarland.com, samedaygaragedoor, truesafe, fastfixgaragedoor, garagetec, supreme, metrogaragedoor |
+| garage door repair McKinney TX | planooverhead, veterangaragedoor, anytimegaragedoor, repairgaragedoors.com, welborn, mckinneydoors.com, aodtexas, garagedoorsmckinneytexas.com |
+| garage door spring repair Plano TX | homeadvisor, angi (Plano Overhead), supreme (sites.google), planooverhead (many spring/city URLs), homeguide, precisiondoor |
+| hail damage garage door repair DFW | planooverhead (4+ hail/weather URLs), pages.dev lead-gen sites, WFAA, ServiceMaster |
+| gate opener repair Allen TX | Google Business listings, angi, MapQuest (Allen Gate Repair Experts), thumbtack, homeadvisor, bbb |
+| garage door repair Winter Park FL | angi, thumbtack, bbb, a1garage, homeadvisor, precisiondoor, dgdoors, garagedoorsfl |
+| garage door repair Sanford FL | Google Business listings, homeadvisor, thumbtack, angi, a1garage, garagedoorsfl, precisiondoor |
+| HOA community gate repair Dallas | angi, bbb, mrhandyman, inframark, Google Business listings (no dedicated gate-company pages) |
+| garage door cable repair Dallas TX | craigslist, planooverhead, many pages.dev spam, porch |
+| brand query stabilitygaragedoors.com | unrelated sites only -> domain still looks unindexed |
+Rotation next week: Richardson, Carrollton, Prosper, Wylie, Rowlett, Sachse; "garage door opener installation Plano"; "gate repair Frisco TX"; "garage door repair Orlando FL"; "garage door repair Apopka FL"; "emergency garage door repair Dallas"; "garage door off track repair Plano".
+
+### Competitor findings (fetched: planooverhead hail blog, garagetec Arlington, veterangaragedoor Mesquite)
+- Plano Overhead hail blog (Dallas): ~1,200 words, 4-step post-storm checklist, insurance documentation, repair vs replace; no FAQ, no JSON-LD; publishes 4+ hail/weather URLs. Stability's hail blog already covers the same angle with FAQPage schema.
+- Garage Tec Arlington: ~3,000+ words, door AND gate repair/installation, apartment/multifamily gate repair, surge damage, UL 325 mention, 6 FAQs, ~11 embedded Google reviews, financing, no JSON-LD seen. Closest model of Stability's positioning; multifamily/HOA gate angle is a gap for us.
+- Veteran Garage Door Mesquite: ~1,200 words, 8 FAQs, 10 named neighborhoods + 5 zips, listed prices and warranties (we cannot copy prices), no schema.
+- Many small-city results are lead-gen/pages.dev clones and directories; gate niche results are directories and Google listings only (low competition).
+- Changed since last week: cannot diff; planooverhead keeps adding city/problem URLs.
+
+### Gaps vs Stability
+1. City pages without local section/FAQs (now fixed for allen, frisco, mesquite; mckinney, carrollton, richardson, garland, arlington etc. remain).
+2. HOA / multifamily / apartment gate content (Garage Tec has it) -> shipped blog this week.
+3. Financing, warranty, listed prices: none on our site; do not invent.
+4. Strengths: JSON-LD FAQ/Article on most pages, gate pages for 15 cities, door+gate on every city page.
+
+### What we learned / what worked
+- Site is still not seen in any query (36+ total over 3 weeks) including brand query -> indexing/authority is the bottleneck, not content. Week 1-2 changes are 1-2 weeks old; no movement measurable.
+- Top-ranking gate results for "HOA gate repair Dallas" are directories: a dedicated HOA page has little real competition.
+
+### Hypotheses
+1. Local sections + unique FAQs on city pages differentiate from the shared template and match "neighborhood" queries.
+2. HOA/community gate guide can rank for low-competition gate informational queries once indexed.
+
+### Actions shipped this week (check next week)
+frisco.html + mesquite.html: new local guide section (zips, existing neighborhoods, symptom-to-service links) + 3 FAQs each with FAQPage schema; new blog-gate-hoa-community-gates.html (Article+FAQPage, links to gate pages), card in blog-gate.html, link from gate-repair.html, sitemap.
 
 ## Week of 2026-12-06 (week 2)
 ### Rankings seen (Stability seen: no, in all 12; search tool gives no positions or map pack)

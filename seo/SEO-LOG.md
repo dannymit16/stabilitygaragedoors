@@ -39,17 +39,17 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - New page emergency-garage-door-repair.html (sitemap, home footer, dfw page links).
 - Titles/meta rewritten on plano, frisco, mckinney, dallas, allen, arlington.
 
-## Priority backlog from competitor intel (updated 2026-12-06)
-1. Add named neighborhoods + zip codes + 2 local FAQs (hail/storm damage, HOA/community gate) to allen, plano, frisco, mckinney (only real, verifiable local facts; no template copy).
-2. Same local content for carrollton, richardson, garland, arlington, mesquite.
-3. og tags + short titles/meta on FL pages (meta 179-200 chars) and index.
-4. og/title/meta on spring-repair, opener-repair, emergency, dfw-garage-door-repair, gates, gate-repair.html, blog.html, blog-gate.html, gallery, access-control blog.
-5. New blog: "Garage door hail damage: repair or replace panels?" (links to new-installation, spring-repair).
-6. New blog: "HOA and community gates in DFW: repair vs replace" (links to gate-repair, gate-installation).
-7. Add Service/FAQ section on cable-repair for "garage door cable repair <city>" using plano/dallas wording, plus link from city pages.
-8. Link new blogs (torsion vs extension, won't close) from cable-repair, off-track-repair, emergency page and relevant city FAQs.
-9. Add emergency page link to main nav/mobile menu on all pages (one batch).
-10. Remaining img alt/width/height on gallery and dfw page.
+## Priority backlog from competitor intel (updated 2026-12-13)
+1. Local section (zips, existing neighborhoods, symptom-to-service links) + 3 unique FAQs with FAQPage schema for mckinney (Wed), then carrollton, richardson, garland, arlington; copy the structure of allen/frisco/mesquite but write fresh text.
+2. Arlington page: add apartment/multifamily gate repair + surge-damage FAQ (Garage Tec ranks with this); link to new HOA gate blog.
+3. New blog: "Storm and power-surge damage to gate openers" (surge damage, what to check, repair vs replace); link from gate-motor-repair and electric-gate-repair.
+4. Add a short HOA/community and apartment gate section to gate-repair-dallas, gate-repair-plano, gate-repair-frisco linking blog-gate-hoa-community-gates.html.
+5. New blog: "Garage door opener installation Plano: what to know before you buy" using only site-stated brands/offers (queries rank planooverhead/directories).
+6. FL pages (orlando, kissimmee, apopka, sanford, winter-park): add local section + 3 FAQs (Florida weather: humidity, storms/hurricane prep, salt-free but moisture rust) - competitors a1garage/dgdoors/garagedoorsfl have city pages.
+7. Emergency page link in main nav/mobile menu on all pages (one batch).
+8. Add "cable repair" local cost-factor FAQ to dallas/plano pages (queries "garage door cable repair Dallas" are weak: craigslist/pages.dev).
+9. dfw-garage-door-repair.html is thin (410 words, no FAQ): add FAQ + city grid.
+10. Remaining img alt/width/height on gallery.
 
 ## 2026-12-03 (local-authority W2)
 - LOCAL-AUTHORITY.md: NAP re-check (no change), 2 winter GBP posts, 5 Q&A, descriptions, photo ideas, link ideas. Suggest adding "since 2017" to site.
@@ -136,3 +136,8 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (standard): garage door repair Murphy TX; gate repair McKinney TX; brand query stabilitygaragedoors.com. Site NOT seen in any. Murphy: Angi, planooverhead (many pages), pages.dev spam sites, Porch. McKinney gates: Angi, BBB, Thumbtack, MapQuest, HomeAdvisor. Brand query: unrelated sites -> still looks unindexed.
 - Needs Danny: Search Console verify + sitemap + request indexing (still open).
 - Next (Sun): health check + weekly summary.
+
+## 2026-12-13 (Sun, competitor intel W3)
+- Rankings (12 queries, extended/standard): site NOT seen in any, brand query returns unrelated sites (still unindexed). Details in COMPETITOR-INTEL.md.
+- Shipped: local guide section + 3 FAQs (FAQPage) on frisco.html and mesquite.html; new blog-gate-hoa-community-gates.html (Article+FAQPage), blog-gate.html card, link from gate-repair.html, sitemap.
+- Needs Danny: Search Console verify + sitemap + request indexing (top priority, still open).
