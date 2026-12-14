@@ -148,3 +148,11 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Week summary (Dec 7-13): CWV image recompress; hail blog + HOA gates blog; gates.html grid bug fixed; allen/frisco/mesquite local sections; gate-repair city linking from 7 gate blogs; GBP drafts batch 2.
 - Needs Danny: Search Console verify + sitemap + request indexing (top priority, still open).
 - Next (Mon): technical/CWV + internal linking; backlog: emergency page nav link, dfw page thin, mckinney local section.
+
+## 2026-12-14 (Mon, technical/CWV + internal linking)
+- Health check: 72/77 pass. Fails: book, schedule, privacy-policy (intentional noindex), gallery (empty lightbox placeholder img), academy.html (new page added by Danny, not linked from the site, no JSON-LD, not in sitemap on purpose: separate training offer).
+- Changed 3 files: academy.html (title 115 -> 51 chars, meta 181 -> 153, canonical + og:* added; body copy untouched); emergency-garage-door-repair.html now links blog-garage-door-cold-weather; gate-installation.html now links blog-gate-hoa-community-gates (both had only 3 inbound links).
+- CWV: nothing new needed. Largest images ~430KB; only index/gallery have a couple of imgs without loading attr (hero/lightbox).
+- Rankings (standard): garage door repair Plano TX; garage spring replacement Frisco TX; brand query stabilitygaragedoors.com. Site NOT seen in any. Plano: Angi, HomeAdvisor, Plano Overhead, HomeGuide, Precision Door. Frisco spring: HomeAdvisor, pages.dev spam sites, planooverhead, Thumbtack, HomeBlue. Brand query: unrelated sites (a Thumbtack "Stability Garage Door" Austin listing) -> domain still looks unindexed.
+- Backlog: mckinney local section (Wed), dfw page thin, academy has no inbound links (Danny's call), emergency page nav link.
+- Needs Danny: Search Console verify + sitemap + request indexing (top priority, still open).
