@@ -156,3 +156,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (standard): garage door repair Plano TX; garage spring replacement Frisco TX; brand query stabilitygaragedoors.com. Site NOT seen in any. Plano: Angi, HomeAdvisor, Plano Overhead, HomeGuide, Precision Door. Frisco spring: HomeAdvisor, pages.dev spam sites, planooverhead, Thumbtack, HomeBlue. Brand query: unrelated sites (a Thumbtack "Stability Garage Door" Austin listing) -> domain still looks unindexed.
 - Backlog: mckinney local section (Wed), dfw page thin, academy has no inbound links (Danny's call), emergency page nav link.
 - Needs Danny: Search Console verify + sitemap + request indexing (top priority, still open).
+
+## 2026-12-15 (Tue, new blog post)
+- Health check: 71/78 by script; remaining flags are intentional/false positives (book, schedule, privacy-policy noindex; academy not in sitemap on purpose; gallery lightbox img; sms: links; index listed as "/" in sitemap). New page passes all checks.
+- Published blog-gate-opener-surge-storm-damage.html (~900 words, Article + FAQPage JSON-LD, 4 FAQs, 10+ internal links to gate service/blog/city pages, safety-first checks, no prices). Added card to blog-gate.html, sitemap entry, inbound links from gate-motor-repair and electric-gate-repair.
+- Rankings (standard): garage door repair Orlando FL; gate repair Dallas TX; brand query stabilitygaragedoors.com. Site NOT seen in any; brand query returns unrelated sites -> still looks unindexed. Orlando: Angi, HomeAdvisor, Thumbtack, OGD, a1garage, dgdoors, garagedoorsfl, Precision Door. Dallas gates: Angi, BBB, mrhandyman, Thumbtack, GBP listings (Everlast Gates, Gate Service LLC).
+- Backlog: mckinney local section (Wed), dfw page thin, FL local sections, emergency nav link, "garage door opener installation Plano" blog.
+- Needs Danny: Search Console verify + sitemap + request indexing (top priority, still open).
