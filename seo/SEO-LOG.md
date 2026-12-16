@@ -163,3 +163,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (standard): garage door repair Orlando FL; gate repair Dallas TX; brand query stabilitygaragedoors.com. Site NOT seen in any; brand query returns unrelated sites -> still looks unindexed. Orlando: Angi, HomeAdvisor, Thumbtack, OGD, a1garage, dgdoors, garagedoorsfl, Precision Door. Dallas gates: Angi, BBB, mrhandyman, Thumbtack, GBP listings (Everlast Gates, Gate Service LLC).
 - Backlog: mckinney local section (Wed), dfw page thin, FL local sections, emergency nav link, "garage door opener installation Plano" blog.
 - Needs Danny: Search Console verify + sitemap + request indexing (top priority, still open).
+
+## 2026-12-16 (Wed, city page)
+- Health check: 73/78 by script; remaining flags intentional/known (book, schedule, privacy-policy noindex; academy not in sitemap on purpose, no JSON-LD; gallery lightbox placeholder img).
+- mckinney.html strengthened: new "Garage Door Help for McKinney Homeowners" section (zips 75069-75072, neighborhoods already on the page, symptom-to-service guidance, 14 internal links to service/blog/gate/nearby city pages), 3 new FAQs (door stops after a few inches, storm damage, gate openers) + FAQPage JSON-LD synced. No new factual claims. Sitemap lastmod updated.
+- Rankings (standard): garage door repair McKinney TX; garage door repair Arlington TX; brand query stabilitygaragedoors.com. Site NOT seen in any; brand query returns unrelated sites (Thumbtack Austin "Stability Garage Door" listing) -> still looks unindexed. McKinney: Angi, BBB, Thumbtack (DoorCraft, On Call, Fast Fix), HomeAdvisor, HomeGuide. Arlington: Craigslist, Angi, HomeAdvisor, HomeGuide, Precision Door.
+- Backlog: carrollton, richardson, garland, arlington local sections (next Wednesdays); dfw page thin; FL local sections; emergency nav link; opener-installation Plano blog.
+- Needs Danny: Search Console verify + sitemap + request indexing (top priority, still open).
