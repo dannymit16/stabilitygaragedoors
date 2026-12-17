@@ -170,3 +170,6 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (standard): garage door repair McKinney TX; garage door repair Arlington TX; brand query stabilitygaragedoors.com. Site NOT seen in any; brand query returns unrelated sites (Thumbtack Austin "Stability Garage Door" listing) -> still looks unindexed. McKinney: Angi, BBB, Thumbtack (DoorCraft, On Call, Fast Fix), HomeAdvisor, HomeGuide. Arlington: Craigslist, Angi, HomeAdvisor, HomeGuide, Precision Door.
 - Backlog: carrollton, richardson, garland, arlington local sections (next Wednesdays); dfw page thin; FL local sections; emergency nav link; opener-installation Plano blog.
 - Needs Danny: Search Console verify + sitemap + request indexing (top priority, still open).
+
+## 2026-12-17 (Thu, local-authority W4)
+- LOCAL-AUTHORITY.md: NAP re-check (no change; only 2 Thumbtack pages; domain search still unindexed), chamber targets (Allen/Plano/McKinney: dues not published, email template), top 5 tasks. Top task: email chambers for dues + directory link; finish Bing/Apple/Yelp/BBB; Search Console still open.
