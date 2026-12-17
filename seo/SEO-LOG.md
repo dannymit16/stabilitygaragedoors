@@ -173,3 +173,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 
 ## 2026-12-17 (Thu, local-authority W4)
 - LOCAL-AUTHORITY.md: NAP re-check (no change; only 2 Thumbtack pages; domain search still unindexed), chamber targets (Allen/Plano/McKinney: dues not published, email template), top 5 tasks. Top task: email chambers for dues + directory link; finish Bing/Apple/Yelp/BBB; Search Console still open.
+
+## 2026-12-17 (Thu, service page depth, daily run)
+- Health check: 74/78 by script; fails are intentional (academy not in sitemap/no JSON-LD, book, schedule, privacy-policy noindex).
+- dfw-garage-door-repair.html (was thinnest service/LP page: 410 words, 0 FAQ, 3 inbound links): added "Which Repair Do You Need?" section (9 internal links to service/blog pages), 4 FAQs (spring/opener/track diagnosis, spring safety, same-day, cities covered) + FAQPage JSON-LD, linked 14 city chips to city pages. Ads form/JS/CTA untouched. Site-stated facts only. Sitemap lastmod updated.
+- Rankings (standard): garage door opener repair McKinney TX; electric gate repair Arlington TX; brand query stabilitygaragedoors.com. Site NOT seen in any; brand query returns unrelated sites -> still looks unindexed. McKinney: Angi, HomeAdvisor, Thumbtack (DoorCraft, Fast Fix, On Call), BBB. Arlington gates: Angi (Momentum Gate Systems), BBB, HomeGuide, 4 Sure Gates (MapQuest).
+- Backlog: carrollton, richardson, garland, arlington local sections (Wednesdays); FL local sections; emergency page nav link (13 inbound); dfw page still only ~3 inbound links; opener-installation Plano blog.
+- Needs Danny: Search Console verify + sitemap + request indexing (top priority, still open).
