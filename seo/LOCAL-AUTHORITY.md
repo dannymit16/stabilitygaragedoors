@@ -148,3 +148,39 @@ Search for the exact name + phone returns only the same 2 Thumbtack pages (Dalla
 ### 7. Reviews reminder (unchanged templates in W1). Add a seasonal line to the SMS: "...and if you like, mention the city and service in your review." Never offer incentives; send to every customer.
 
 ### Status board changes this week: none (still open: Bing Places, Apple Business Connect, Yelp, BBB, Facebook, Nextdoor; confirm which Thumbtack page is Danny's).
+
+
+---
+## WEEK OF 2026-12-17 (W4: NAP re-check + new link targets)
+**Top task:** Ask 3 chambers (Allen, Plano, McKinney) for their 2027 dues and whether the member directory page links to the member's own website; join the one with the best price/link (a real, relevant local backlink + directory page). In parallel finish the free W1 items still open: Bing Places, Apple Business Connect, Yelp, BBB.
+
+### 1. NAP re-check (no change, 4th week)
+- Searches for exact name + phone (945) 360-1274, "Stability Garage Doors" + Yelp/BBB/Facebook/Nextdoor/Angi, and the domain stabilitygaragedoors.com: only the same 2 Thumbtack pages surface (Dallas "Stability Garage Doors" inactive/deleted; Austin "Stability Garage Door", 2024). No Yelp, BBB, Angi/HomeAdvisor, Facebook, Nextdoor, Yellow Pages, MapQuest, Foursquare, Bing, Apple or chamber listing seen (absence in search is not proof).
+- The domain search itself returns unrelated sites again (consistent with the SEO-LOG note: site still looks unindexed). Off-site citations + Search Console indexing request are the two fastest fixes.
+- No mismatch to correct; the risk is the two Thumbtack pages with an unverified owner. Danny: confirm whether either is his.
+
+### 2. New link/citation targets (free or low cost, legit)
+Researched this week (what the pages actually say):
+| # | Target | Finding | Next step | Effort |
+|---|---|---|---|---|
+| 1 | Allen Chamber (allenchamber.com/members/membership-levels) | Levels Basic / Sterling / Platinum. Basic = web page listing + referrals. Dues NOT published on page; unclear if listing links to member site | Email/call staff: dues for Basic, does the listing link to my website? | Low (email) |
+| 2 | Plano Chamber (planochamber.org/membership) | Directory at members.planochamber.org/list/. Dues not on page (2027 Membership Guide PDF linked). Join form: members.planochamber.org/member/newmemberapp/. Contact info@planochamber.org, 972-424-7547. "Maximize Your Membership Orientation" every other month | Read the 2027 guide for dues; attend orientation before paying | Low |
+| 3 | McKinney Chamber (mckinneychamber.com/membership-benefits) | Page lists networking, marketing/promotion, education, referral credit; no dues, directory link or join steps shown | Ask for dues + directory details | Low |
+| 4 | Frisco, Richardson, Garland, Arlington, Dallas Regional chambers | Not checked this week | Same email template (below) | Low |
+| 5 | BBB free business profile (bbb.org/get-listed) | BBB category pages for Plano/Frisco/Allen home services exist and list many competitors; Stability not there | Request free profile; accreditation is paid and optional | Low |
+| 6 | Qwoted / Featured expert profile | See W3 | Create profile, answer 1 query/month | Med |
+| 7 | Manufacturer/supplier installer pages | Only brands Danny really installs (site mentions LiftMaster, Viking, FAAC for gates/openers) | Ask supplier rep how to be listed as an installer | Med |
+| 8 | Community Impact / Patch announcements | See W3, release A | Send release | Low |
+Skip: any paid-link "directory" packages, link farms, PBNs, or chamber "sponsored content" sold as SEO.
+
+**Email template to chambers (paste):** "Hi, I'm Danny with Stability Garage Doors, a locally owned, licensed and insured garage door and gate company serving [City] and nearby DFW cities. Could you tell me (1) the annual dues for the lowest membership level, and (2) whether the online member directory page includes a link to the member's website and phone number? Thank you. (945) 360-1274 / stabilitygaragedoors@gmail.com."
+
+**Top 5 for Danny/staff this week (step-by-step):**
+1. Chambers: send the template above to Allen, Plano, McKinney (3 emails, 10 min). Pick one after dues come back.
+2. Bing Places (bingplaces.com): sign in -> Import from Google -> verify. 10 min.
+3. Apple Business Connect (businessconnect.apple.com): add business, category Garage Door Service, DFW service area, phone, site. 10 min.
+4. Yelp (biz.yelp.com) + BBB (bbb.org/get-listed): same NAP, 5 real job photos on Yelp. Do not ask customers for Yelp reviews.
+5. Search Console: verify stabilitygaragedoors.com, submit sitemap.xml, request indexing of the home page (open since Dec 7; biggest lever).
+
+### 3. Status board changes: none (still open: Bing, Apple, Yelp, BBB, Facebook, Nextdoor, chambers; confirm Thumbtack ownership).
+Next week (W1 cycle): NAP + citations + reviews refresh; W2 GBP content; W3 PR/seasonal (New Year, winter storm).
