@@ -43,3 +43,26 @@ Button: Learn more -> https://stabilitygaragedoors.com/maintenance.html
 ## More review replies
 - Emergency call: "Thank you, [Name]. We're glad we could help when you needed it. We're here 24/7 at (945) 360-1274."
 - Gate job: "Thanks, [Name]! Happy your gate in [City] is working again. Call us anytime at (945) 360-1274."
+
+---
+# GBP drafts batch 3 — 2026-12-19 (ready to paste)
+Same rule: only site-stated facts. Add a real job photo to each post. Phone: (945) 360-1274.
+
+## 2 new posts
+**Post 5 (Update, broken spring)**
+A loud bang from the garage and a door that won't lift usually means a broken spring. Don't try to force it open. Stability Garage Doors is licensed & insured, offers free estimates and 24/7 emergency service across Dallas-Fort Worth and Orlando. Call (945) 360-1274.
+Button: Call now
+
+**Post 6 (Update, Florida)**
+Serving Orlando, Apopka, Kissimmee, Sanford and Winter Park: garage door repair, openers, springs, cables and gate repair. Free estimates, licensed & insured, 24/7 emergency service. Call (945) 360-1274 or visit https://stabilitygaragedoors.com/orlando-fl.html
+Button: Learn more -> https://stabilitygaragedoors.com/orlando-fl.html
+
+## 3 more Q&As
+1. **Do you repair broken garage door springs?** Yes. Spring and cable repair is one of our core services. Call (945) 360-1274; free estimates. Details: https://stabilitygaragedoors.com/spring-repair.html
+2. **Do you install new garage doors?** Yes, see https://stabilitygaragedoors.com/new-installation.html or call (945) 360-1274.
+3. **Do you offer a maintenance service?** Yes, a $69 maintenance tune-up. Details: https://stabilitygaragedoors.com/maintenance.html
+
+## More review replies
+- Spring repair: "Thank you, [Name]! Glad we got your door in [City] moving safely again. We're here 24/7 at (945) 360-1274."
+- Opener job: "Thanks, [Name]! Happy your opener is working again. Call us anytime at (945) 360-1274."
+- Neutral/unclear: "Thank you for taking the time to review us, [Name]. If there is anything we can do, call (945) 360-1274."

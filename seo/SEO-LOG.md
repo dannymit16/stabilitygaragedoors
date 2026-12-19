@@ -189,3 +189,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Gap: Dallas gate and Frisco spring winners use dedicated service+city pages (e.g. "electric-gate-repair-dallas-tx", "garage-door-spring-replacement-frisco-tx"); we have gate-repair-dallas and spring-repair + city pages, so coverage exists; next lever is depth/local content and reviews.
 - Backlog: carrollton/richardson/garland/arlington local sections (Wed); FL local sections; emergency nav link.
 - Needs Danny: Search Console sitemap submit + request indexing for money pages (site is indexed now, so verification/sitemap is still worth doing).
+
+## 2026-12-19 (Sat, GBP support)
+- Health check: 75/78 pass; fails are only intentional noindex pages (book, schedule, privacy-policy). No broken links/JSON. No site edits today.
+- seo/GBP-DRAFTS.md: batch 3 added (2 posts, 3 Q&As, 3 review replies), site-stated facts only.
+- Rankings (standard): garage door repair Prosper TX; garage door repair Kissimmee FL; brand query stabilitygaragedoors.com. Site NOT seen in top results of any (brand query returned unrelated sites this time, even though site: query showed it indexed on 12-18). Prosper: Angi, HomeAdvisor, Networx, pages.dev spam, planooverhead. Kissimmee: Angi, Thumbtack, BBB, a1garage, dgdoors, Precision Door.
+- Needs Danny: Search Console sitemap submit + request indexing (still open).
+- Next (Sun): health check + weekly summary.
