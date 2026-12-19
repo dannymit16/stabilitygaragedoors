@@ -196,3 +196,4 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (standard): garage door repair Prosper TX; garage door repair Kissimmee FL; brand query stabilitygaragedoors.com. Site NOT seen in top results of any (brand query returned unrelated sites this time, even though site: query showed it indexed on 12-18). Prosper: Angi, HomeAdvisor, Networx, pages.dev spam, planooverhead. Kissimmee: Angi, Thumbtack, BBB, a1garage, dgdoors, Precision Door.
 - Needs Danny: Search Console sitemap submit + request indexing (still open).
 - Next (Sun): health check + weekly summary.
+- 2026-12-19 (later): Danny chose URL-prefix + HTML file verification; added googleb55610a11c0e7a84.html (do not delete). Next: Danny clicks Verify, submits sitemap.xml, requests indexing for money pages.
