@@ -204,3 +204,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (12 queries): site NOT seen in any; Richardson/Carrollton/Wylie/Rowlett/Sachse/Apopka = directories + city-clone sites; gate Frisco = gate specialists + Garage Tec. Details in COMPETITOR-INTEL.md.
 - Shipped: richardson.html + carrollton.html local guide + 3 FAQs each (FAQPage synced); gate-repair-frisco.html 4 FAQs + FAQPage schema; sitemap lastmod. JSON-LD parsed, links resolve.
 - Backlog replaced (see above). Needs Danny: Request indexing on money pages in Search Console (optional).
+
+## 2026-12-20 (Sun, health check + week summary, daily run)
+- Health check (scripted): 74/74 indexable pages pass (h1, title 30-60, meta 120-160, canonical, og, JSON-LD parses, alt, internal links/images resolve, in sitemap). Excluded intentionally: book, schedule, privacy-policy, academy, GSC verification file. sitemap.xml + robots.txt present. No site edits today.
+- Rankings (standard): "stabilitygaragedoors.com garage door repair" and "site:stabilitygaragedoors.com" -> site NOT seen (unrelated results); search tool is not reliable for site: queries (12-18 it did show the site).
+- Week summary (Dec 14-20): academy meta fixed; blog-gate-opener-surge-storm-damage published; mckinney, richardson, carrollton local sections + FAQs; dfw page depth; internal linking on 11 blogs; GSC verified + sitemap submitted (74 pages); GBP drafts batch 3; gate-repair-frisco FAQs.
+- Needs Danny: Request indexing on money pages in Search Console (optional).
+- Next (Mon): technical/CWV + internal linking; backlog: garland/arlington local sections, FL local sections, gate-repair FAQs, emergency nav link.
