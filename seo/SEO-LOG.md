@@ -39,16 +39,16 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - New page emergency-garage-door-repair.html (sitemap, home footer, dfw page links).
 - Titles/meta rewritten on plano, frisco, mckinney, dallas, allen, arlington.
 
-## Priority backlog from competitor intel (updated 2026-12-13)
-1. Local section (zips, existing neighborhoods, symptom-to-service links) + 3 unique FAQs with FAQPage schema for mckinney (Wed), then carrollton, richardson, garland, arlington; copy the structure of allen/frisco/mesquite but write fresh text.
-2. Arlington page: add apartment/multifamily gate repair + surge-damage FAQ (Garage Tec ranks with this); link to new HOA gate blog.
-3. New blog: "Storm and power-surge damage to gate openers" (surge damage, what to check, repair vs replace); link from gate-motor-repair and electric-gate-repair.
-4. Add a short HOA/community and apartment gate section to gate-repair-dallas, gate-repair-plano, gate-repair-frisco linking blog-gate-hoa-community-gates.html.
-5. New blog: "Garage door opener installation Plano: what to know before you buy" using only site-stated brands/offers (queries rank planooverhead/directories).
-6. FL pages (orlando, kissimmee, apopka, sanford, winter-park): add local section + 3 FAQs (Florida weather: humidity, storms/hurricane prep, salt-free but moisture rust) - competitors a1garage/dgdoors/garagedoorsfl have city pages.
+## Priority backlog from competitor intel (updated 2026-12-20)
+1. Local section (zips, existing neighborhoods, symptom-to-service links) + 3 unique FAQs with FAQPage schema for garland (Wed), then arlington, plano, dallas; same structure as mckinney/richardson/carrollton, fresh text.
+2. Add 3-4 FAQs + FAQPage schema to the other 14 gate-repair-<city> pages (one or two per day; frisco.html done): won't close, HOA/community entrances, storm/surge, slow/noisy motor; vary wording per city.
+3. New blog: "Garage door opener buying guide: horsepower, belt vs chain vs screw, battery backup, Wi-Fi" (site-stated brands only, no prices); link from opener-repair and plano.html. Targets "opener installation Plano".
+4. New blog/section: "Can an old manual gate be automated?" and "gate installer gone out of business: who services it?" (Garage Tec FAQs); link from gate-installation and gate-motor-repair.
+5. Arlington page: apartment/multifamily gate repair + surge-damage FAQ; link to HOA gate blog.
+6. FL pages (orlando, kissimmee, apopka, sanford, winter-park): local section + 3 FAQs (humidity/rust, storms/hurricane prep, openers after outages).
 7. Emergency page link in main nav/mobile menu on all pages (one batch).
-8. Add "cable repair" local cost-factor FAQ to dallas/plano pages (queries "garage door cable repair Dallas" are weak: craigslist/pages.dev).
-9. dfw-garage-door-repair.html is thin (410 words, no FAQ): add FAQ + city grid.
+8. Add gate by-city "who we serve" HOA/apartment line to gate-repair-dallas, plano with link to blog-gate-hoa-community-gates.
+9. wylie, rowlett, sachse, murphy, prosper city pages: local section + FAQs (directory-dominated SERPs, easiest wins).
 10. Remaining img alt/width/height on gallery.
 
 ## 2026-12-03 (local-authority W2)
@@ -199,3 +199,8 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - 2026-12-19 (later): Danny chose URL-prefix + HTML file verification; added googleb55610a11c0e7a84.html (do not delete). Next: Danny clicks Verify, submits sitemap.xml, requests indexing for money pages.
 - 2026-12-19: Search Console ownership VERIFIED (URL prefix, HTML file). Remaining for Danny: submit sitemap.xml + Request indexing on money pages.
 - 2026-12-19: sitemap.xml SUBMITTED in GSC, success, 74 pages discovered. Remaining for Danny: Request indexing on money pages (optional, ~10/day).
+
+## 2026-12-20 (Sun, competitor intel W4)
+- Rankings (12 queries): site NOT seen in any; Richardson/Carrollton/Wylie/Rowlett/Sachse/Apopka = directories + city-clone sites; gate Frisco = gate specialists + Garage Tec. Details in COMPETITOR-INTEL.md.
+- Shipped: richardson.html + carrollton.html local guide + 3 FAQs each (FAQPage synced); gate-repair-frisco.html 4 FAQs + FAQPage schema; sitemap lastmod. JSON-LD parsed, links resolve.
+- Backlog replaced (see above). Needs Danny: Request indexing on money pages in Search Console (optional).
