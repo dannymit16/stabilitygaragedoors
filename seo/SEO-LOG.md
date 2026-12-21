@@ -211,3 +211,11 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Week summary (Dec 14-20): academy meta fixed; blog-gate-opener-surge-storm-damage published; mckinney, richardson, carrollton local sections + FAQs; dfw page depth; internal linking on 11 blogs; GSC verified + sitemap submitted (74 pages); GBP drafts batch 3; gate-repair-frisco FAQs.
 - Needs Danny: Request indexing on money pages in Search Console (optional).
 - Next (Mon): technical/CWV + internal linking; backlog: garland/arlington local sections, FL local sections, gate-repair FAQs, emergency nav link.
+
+## 2026-12-21 (Mon, technical/CWV + internal linking)
+- Health check: 73/74 indexable pages pass (only gallery: empty lightbox placeholder img, known). Links/images/JSON-LD/sitemap/robots OK.
+- Changed 10 files (arlington, dallas, garland, murphy, plano, prosper, richardson, rowlett, sachse, wylie): footer link to emergency-garage-door-repair.html (inbound 15 -> 25). Lowest inbound counts now 4 (several blogs); no orphans among indexable pages.
+- CWV: largest site images ~440KB (unchanged); assets/ads PNGs 1.2-1.5MB are not linked from indexable pages. No change needed.
+- Rankings (standard): garage door repair Plano TX; garage door opener repair McKinney TX; brand query stabilitygaragedoors.com. Site NOT seen in any. Plano: Angi, HomeAdvisor, Plano Overhead, HomeGuide, Precision Door. McKinney opener: Angi, HomeAdvisor, Thumbtack (DoorCraft, On Call, Fast Fix), BBB. Brand query: unrelated sites.
+- Backlog: garland/arlington local sections (Wed), gate-repair FAQs, FL local sections, opener buying guide blog.
+- Next (Tue): publish new blog (opener buying guide).
