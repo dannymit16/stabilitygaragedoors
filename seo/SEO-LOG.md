@@ -219,3 +219,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (standard): garage door repair Plano TX; garage door opener repair McKinney TX; brand query stabilitygaragedoors.com. Site NOT seen in any. Plano: Angi, HomeAdvisor, Plano Overhead, HomeGuide, Precision Door. McKinney opener: Angi, HomeAdvisor, Thumbtack (DoorCraft, On Call, Fast Fix), BBB. Brand query: unrelated sites.
 - Backlog: garland/arlington local sections (Wed), gate-repair FAQs, FL local sections, opener buying guide blog.
 - Next (Tue): publish new blog (opener buying guide).
+
+## 2026-12-22 (Tue, new blog)
+- Health check: 75/75 indexable pages pass (index is listed in sitemap as "/"). Links/JSON-LD parse OK.
+- Published blog-garage-door-opener-buying-guide.html (~1,080 words): belt vs chain vs screw, jackshaft, horsepower, battery backup, Wi-Fi, safety sensors, repair vs replace; 5 FAQs + Article + FAQPage JSON-LD; no prices; only site-stated claims (LiftMaster/Chamberlain most installed, same-day may be available). Card added to blog.html, sitemap entry, inbound links from opener-repair, blog-opener-after-power-outage, blog-when-replace-garage-door-opener, blog.html.
+- Rankings (standard): garage door repair Plano TX; gate repair Dallas TX; garage door opener installation Plano TX. Site NOT seen in any. Plano repair: Angi, HomeAdvisor, Plano Overhead, HomeGuide, Precision Door. Dallas gate: Angi, BBB, mrhandyman, Thumbtack, GBP listings. Plano opener install: HomeAdvisor, Angi, planooverhead.com, HomeGuide.
+- Backlog: garland/arlington local sections (Wed), gate-repair FAQs, FL local sections.
+- Next (Wed): strengthen garland.html.
