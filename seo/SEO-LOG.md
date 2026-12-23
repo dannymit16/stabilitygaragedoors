@@ -226,3 +226,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (standard): garage door repair Plano TX; gate repair Dallas TX; garage door opener installation Plano TX. Site NOT seen in any. Plano repair: Angi, HomeAdvisor, Plano Overhead, HomeGuide, Precision Door. Dallas gate: Angi, BBB, mrhandyman, Thumbtack, GBP listings. Plano opener install: HomeAdvisor, Angi, planooverhead.com, HomeGuide.
 - Backlog: garland/arlington local sections (Wed), gate-repair FAQs, FL local sections.
 - Next (Wed): strengthen garland.html.
+
+## 2026-12-23 (Wed, city page)
+- Health check: 75/75 indexable pages pass (h1, title, meta, canonical, og, JSON-LD parses, internal links/images resolve, in sitemap).
+- garland.html strengthened: new "Garage Door Help for Garland Homeowners" section (zips 75040-75044, neighborhoods already on page, symptom-to-service guidance, 16 internal links incl. emergency page and nearby cities), 3 new FAQs (door reverses/sensors, stuck door after storm safety, gate repair) + FAQPage JSON-LD synced (6 Qs). No new factual claims. Sitemap lastmod updated.
+- Rankings (standard): garage door repair Garland TX; gate repair Dallas TX; garage spring replacement Frisco TX. Site NOT seen in any. Garland: Angi, HomeAdvisor, HomeGuide, Thumbtack (TrueSafe), planooverhead. Dallas gate: Angi, BBB, mrhandyman, Thumbtack, GBP listings. Frisco springs: HomeAdvisor, pages.dev clones, planooverhead, HomeBlue.
+- Backlog: arlington local section (next Wed), gate-repair FAQs (13 pages), FL local sections.
+- Next (Thu): service page depth.
