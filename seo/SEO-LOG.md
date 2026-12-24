@@ -233,3 +233,6 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (standard): garage door repair Garland TX; gate repair Dallas TX; garage spring replacement Frisco TX. Site NOT seen in any. Garland: Angi, HomeAdvisor, HomeGuide, Thumbtack (TrueSafe), planooverhead. Dallas gate: Angi, BBB, mrhandyman, Thumbtack, GBP listings. Frisco springs: HomeAdvisor, pages.dev clones, planooverhead, HomeBlue.
 - Backlog: arlington local section (next Wed), gate-repair FAQs (13 pages), FL local sections.
 - Next (Thu): service page depth.
+
+## 2026-12-24 (Thu, local-authority W5)
+- LOCAL-AUTHORITY.md: NAP re-check (no change; only 2 Thumbtack pages), Richardson/Frisco chamber findings, review templates refresh. Top task: claim Bing Places + Apple Business Connect (still open since 12-02), then chamber emails.

@@ -12,7 +12,8 @@ Rotation: W1 NAP + citations + reviews | W2 GBP content | W3 PR/seasonal | W4 NA
 | BBB | not found | |
 | Angi / HomeAdvisor | not found | |
 | Nextdoor, Facebook page | not found / cannot verify | Site has a Meta pixel only, no social links |
-| Yellow Pages, Manta, MapQuest, Foursquare, Bing Places, Apple Business Connect, Chamber | not found | |
+| Yellow Pages, Manta, MapQuest, Foursquare, Bing Places, Apple Business Connect | not found (re-checked 2026-12-24) | Still unclaimed after 3 weeks: Bing + Apple are the first two to do |
+| Chambers | NOT joined | Richardson Chamber published 2025 dues: Legacy $600/yr, Marketplace $1,200/yr (listing-link policy not stated; 2027 may differ). Frisco: no dues on page, directory at app.friscochamber.com. Allen/Plano/McKinney: see W4 |
 Canonical NAP to use everywhere: Name "Stability Garage Doors" (site title: "Stability Garage Doors & Gates") | Phone (945) 360-1274 | Web https://stabilitygaragedoors.com/ | Email stabilitygaragedoors@gmail.com | Category: Garage door supplier/repair service | Service-area business (no public address unless Danny confirms one).
 Decision for Danny: pick ONE name (recommend "Stability Garage Doors" to match GBP) and use it on every listing.
 
@@ -184,3 +185,43 @@ Skip: any paid-link "directory" packages, link farms, PBNs, or chamber "sponsore
 
 ### 3. Status board changes: none (still open: Bing, Apple, Yelp, BBB, Facebook, Nextdoor, chambers; confirm Thumbtack ownership).
 Next week (W1 cycle): NAP + citations + reviews refresh; W2 GBP content; W3 PR/seasonal (New Year, winter storm).
+
+
+---
+## WEEK OF 2026-12-24 (W5 = W1 cycle: NAP + citations + reviews refresh)
+**Top task:** Claim Bing Places (Import from Google, ~10 min) and Apple Business Connect (~10 min). They have been open since 12-02, cost nothing, and give the first two consistent citations with the exact NAP. Then send the chamber email below to Frisco and Richardson.
+
+### 1. NAP re-check (no change, 5th week; 2026-12-24)
+- Searched exact name + phone (945) 360-1274, name + Yelp/BBB/Facebook/Nextdoor/Angi, and the domain. Only the same 2 Thumbtack pages appear (Dallas "Stability Garage Doors", inactive/deleted; Austin "Stability Garage Door"). No Yelp, BBB, Angi/HomeAdvisor, Facebook, Nextdoor, Bing, Apple, Foursquare, Yellow Pages listing seen (absence in search is not proof). The domain query still returns unrelated sites.
+- No mismatch found. Open risk unchanged: Danny must say whether either Thumbtack page is his. If the Dallas one is his, reactivate or close it so it does not linger.
+- "Since 2017" is still not on the site (index.html has no "2017"). Add it to the homepage so it can be used everywhere.
+- Site has no Facebook/Instagram/Yelp links (only a Meta pixel). When Facebook page exists, add it to the site's sameAs schema.
+
+### 2. Citation targets researched this week
+| Target | What the page says | Next step | Effort |
+|---|---|---|---|
+| Richardson Chamber (richardsonchamber.com, 2025 membership PDF) | Dues: Legacy $600/yr, Marketplace $1,200/yr, Non-profit $350/yr; Legacy includes a "Chamber directory listing"; link to member site not stated; paper application, check or card | Email to ask 2027 dues + whether the listing links to the member website | Low |
+| Frisco Chamber (friscochamber.com/join-the-chamber/) | No dues shown; directory at app.friscochamber.com; ~30% of members are outside the city limits | Email to ask dues + link policy | Low |
+| Bing Places | not claimed | bingplaces.com > Import from Google > verify | Low |
+| Apple Business Connect | not claimed | businessconnect.apple.com, category Garage Door Service, DFW service area | Low |
+| BBB free profile | not found | bbb.org/get-listed (accreditation is paid, skip) | Low |
+Skip: paid-link packages, link farms, PBNs.
+**Chamber email (paste):** "Hi, I'm Danny with Stability Garage Doors, a locally owned, licensed and insured garage door and gate company serving [City] and nearby DFW cities. What are the 2027 annual dues for your lowest membership level, and does the online member directory listing link to the member's website? Thank you. (945) 360-1274 / stabilitygaragedoors@gmail.com."
+**Top 5 this week (step by step):**
+1. Bing Places: sign in, Import from Google, verify by phone/email.
+2. Apple Business Connect: sign in with Apple ID, add business, phone, site, service area, verify.
+3. BBB: request free profile with the exact NAP (no street address unless Danny confirms one).
+4. Send the chamber email to Frisco and Richardson (Allen/Plano/McKinney from W4 if not yet sent).
+5. Reply to the 2 Thumbtack questions: which page is his.
+
+### 3. Reviews refresh (no incentives, ask every customer, never filter)
+**Where to get the link:** Google Business Profile > "Ask for reviews" gives a short link and QR code. Use that exact link.
+**SMS (holiday/winter version):** "Hi [Name], thanks for choosing Stability Garage Doors today. If you were happy with your [spring/opener/gate] service in [City], a quick Google review helps neighbors find us. If you like, mention the city and what we fixed: [GBP review link]. Happy holidays! (945) 360-1274"
+**Email:** Subject: "How did we do in [City]?" Body: "Hi [Name], thank you for letting us help with your [service] in [City]. An honest Google review helps other homeowners: [link]. If anything wasn't right, reply here or call (945) 360-1274 and we'll make it right. - Stability Garage Doors"
+**Follow-up SMS (once, 3 days later, only if no review):** "Hi [Name], just a gentle reminder from Stability Garage Doors. If you have a minute, here is the review link: [link]. Thank you either way."
+**Replies:** 5-star: "Thank you, [Name]! Glad we could take care of your [service] in [City]. Call anytime at (945) 360-1274. - Stability Garage Doors" | 3-star: "Thank you for the honest feedback, [Name]. We'd like to understand what could have been better. Please call (945) 360-1274 so we can follow up." | 1-star: "We're sorry your experience fell short, [Name]. Please call (945) 360-1274 or email stabilitygaragedoors@gmail.com so we can make it right." (no job details in public).
+**Tech routine after every job:** (1) before leaving, show the QR code or send the SMS; (2) note city + service in the job record; (3) Friday: office sends missed requests; (4) Monday: reply to every new review within 48h; (5) monthly: count reviews per city and push the thin ones.
+
+### 4. Status board changes
+Added chamber dues info (Richardson, Frisco). Everything else open: Bing, Apple, Yelp, BBB, Facebook, Nextdoor, chamber join, Thumbtack ownership.
+Next week (W2 cycle): GBP content refresh (New Year / winter-storm posts, new Q&A).
