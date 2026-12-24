@@ -236,3 +236,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 
 ## 2026-12-24 (Thu, local-authority W5)
 - LOCAL-AUTHORITY.md: NAP re-check (no change; only 2 Thumbtack pages), Richardson/Frisco chamber findings, review templates refresh. Top task: claim Bing Places + Apple Business Connect (still open since 12-02), then chamber emails.
+
+## 2026-12-24 (Thu, service page depth)
+- Health check: 75/75 indexable pages pass (h1, title, meta, canonical, JSON-LD parses, links/images resolve, in sitemap).
+- gate-repair.html (only service page with 5 FAQs vs 6 elsewhere): +2 FAQs (safety of a stuck/grinding gate; storm/surge damage) with links to blog-gate-maintenance-tips and blog-gate-opener-surge-storm-damage; FAQPage JSON-LD synced (7 Qs). No prices/new claims. Sitemap lastmod updated.
+- Rankings (standard): electric gate repair Arlington TX; garage door repair Orlando FL; brand query stabilitygaragedoors.com. Site NOT seen in any. Arlington gates: Angi, BBB, HomeGuide, 4 Sure Gates (MapQuest). Orlando: Angi, HomeAdvisor, Thumbtack, HomeGuide, ogd.com, dgdoors, garagedoorsfl, a1garage. Brand query: unrelated sites (a Thumbtack "Stability Garage Door" Austin listing is not ours).
+- Backlog: arlington local section (next Wed), gate-repair FAQs on city pages, FL local sections. Next (Fri): internal linking + competitor gap.
+- Needs Danny: Request indexing on money pages in GSC (optional); Bing Places + Apple Business Connect (see LOCAL-AUTHORITY.md).
