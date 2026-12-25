@@ -243,3 +243,11 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (standard): electric gate repair Arlington TX; garage door repair Orlando FL; brand query stabilitygaragedoors.com. Site NOT seen in any. Arlington gates: Angi, BBB, HomeGuide, 4 Sure Gates (MapQuest). Orlando: Angi, HomeAdvisor, Thumbtack, HomeGuide, ogd.com, dgdoors, garagedoorsfl, a1garage. Brand query: unrelated sites (a Thumbtack "Stability Garage Door" Austin listing is not ours).
 - Backlog: arlington local section (next Wed), gate-repair FAQs on city pages, FL local sections. Next (Fri): internal linking + competitor gap.
 - Needs Danny: Request indexing on money pages in GSC (optional); Bing Places + Apple Business Connect (see LOCAL-AUTHORITY.md).
+
+## 2026-12-25 (Fri, internal linking + competitor gap)
+- Health check: 75/75 indexable pages pass (script flags only sms: links = false positive). Links/images/JSON-LD/sitemap OK.
+- Internal linking: 9 blogs got extra "Related Help" links (cold-weather, springs-last, torsion-vs-extension, opener buying guide, dfw page, gate access control, gate install guide, gate repair cost). Lowest inbound counts went from 4-5 to 5-7 (dfw page 4 -> 6).
+- Rankings (standard): garage door opener repair McKinney TX; garage door repair Frisco TX; gate repair Plano TX. Site NOT seen in any. McKinney: Angi, HomeAdvisor, Thumbtack (DoorCraft, On Call, Fast Fix), BBB. Frisco: Thumbtack, Angi, HomeAdvisor, HomeGuide, Precision Door. Plano gates: Angi, BBB, Thumbtack, HomeGuide, GBP listings.
+- Gap: top results are all directories; no local contractor site dominates these queries, so depth + reviews + GBP are the levers.
+- Backlog: arlington local section (next Wed), gate-repair FAQs on city pages, FL local sections.
+- Needs Danny: Request indexing on money pages in GSC (optional); Bing Places + Apple Business Connect.
