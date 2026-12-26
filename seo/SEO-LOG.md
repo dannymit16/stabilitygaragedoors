@@ -251,3 +251,11 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Gap: top results are all directories; no local contractor site dominates these queries, so depth + reviews + GBP are the levers.
 - Backlog: arlington local section (next Wed), gate-repair FAQs on city pages, FL local sections.
 - Needs Danny: Request indexing on money pages in GSC (optional); Bing Places + Apple Business Connect.
+
+## 2026-12-26 (Sat, GBP support)
+- Health check: 75/75 indexable pages pass (script run; sitemap + robots OK). No site edits today.
+- seo/GBP-DRAFTS.md: batch 4 added (2 posts, 3 Q&As, 2 review replies), site-stated facts only.
+- Rankings (standard): garage door repair Plano TX; electric gate repair Arlington TX; garage door repair Winter Park FL. Site NOT seen in any. Plano: Angi, HomeAdvisor, HomeGuide, Precision Door, planooverhead. Arlington gates: Angi, BBB, HomeGuide, 4 Sure Gates (MapQuest). Winter Park: Angi, Thumbtack, BBB, a1garage, dgdoors, Precision Door.
+- Backlog: arlington local section (next Wed), gate-repair FAQs on city pages, FL local sections.
+- Needs Danny: Request indexing on money pages in GSC (optional); Bing Places + Apple Business Connect.
+- Next (Sun): health check + weekly summary.

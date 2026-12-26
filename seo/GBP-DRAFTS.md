@@ -66,3 +66,25 @@ Button: Learn more -> https://stabilitygaragedoors.com/orlando-fl.html
 - Spring repair: "Thank you, [Name]! Glad we got your door in [City] moving safely again. We're here 24/7 at (945) 360-1274."
 - Opener job: "Thanks, [Name]! Happy your opener is working again. Call us anytime at (945) 360-1274."
 - Neutral/unclear: "Thank you for taking the time to review us, [Name]. If there is anything we can do, call (945) 360-1274."
+
+---
+# GBP drafts batch 4 — 2026-12-26 (ready to paste)
+Same rule: only site-stated facts. Add a real job photo to each post. Phone: (945) 360-1274.
+
+## 2 new posts
+**Post 7 (Update, New Year)**
+Start the new year with a garage door that works every time. If your door is slow, noisy, off track or won't close fully, call Stability Garage Doors. Licensed & insured, free estimates, 24/7 emergency service in Dallas-Fort Worth and Orlando. Call (945) 360-1274.
+Button: Call now
+
+**Post 8 (Update, openers and gates)**
+Opener or gate motor acting up? We repair and replace garage door openers and automatic gate openers. Same-day appointments may be available. Free estimates. Call (945) 360-1274 or see https://stabilitygaragedoors.com/automatic-gate-opener.html
+Button: Learn more -> https://stabilitygaragedoors.com/automatic-gate-opener.html
+
+## 3 more Q&As
+1. **My garage door came off the track. Can you fix it?** Yes. Please do not force it open or closed. Call (945) 360-1274 and we will help. Details: https://stabilitygaragedoors.com/off-track-repair.html
+2. **Do you repair broken garage door cables?** Yes. Details: https://stabilitygaragedoors.com/cable-repair.html or call (945) 360-1274.
+3. **Do you serve Orlando, Florida?** Yes: Orlando, Apopka, Kissimmee, Sanford and Winter Park. See https://stabilitygaragedoors.com/orlando-fl.html
+
+## More review replies
+- Off-track/cable job: "Thank you, [Name]! Glad your door in [City] is back on track and working safely. Call us anytime at (945) 360-1274."
+- Repeat customer: "Thanks again, [Name], for trusting us once more. We're here whenever you need us at (945) 360-1274."
