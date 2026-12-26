@@ -259,3 +259,4 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Backlog: arlington local section (next Wed), gate-repair FAQs on city pages, FL local sections.
 - Needs Danny: Request indexing on money pages in GSC (optional); Bing Places + Apple Business Connect.
 - Next (Sun): health check + weekly summary.
+- 2026-12-26 (later, Danny asked for max map-pack support): index.html LocalBusiness JSON-LD enriched (@id, url, email, logo, image, 20 service cities as City objects); sitemap lastmod. New seo/GBP-SETUP-CHECKLIST.md (full GBP checklist: categories, service areas, description, services, photos, posts, reviews, citations, do-nots). Waiting for Danny: GBP profile link + review link, address yes/no, approval to add "since 2017" to site.
