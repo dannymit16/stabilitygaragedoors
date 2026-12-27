@@ -265,3 +265,9 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (12 queries): site NOT seen in any (0/60 over 5 weeks). Arlington/Allen SERPs are contractor pages; Dallas gates = gate specialists (Garage Tec 14 FAQs); small cities = directories + pages.dev clones. Details in COMPETITOR-INTEL.md.
 - Shipped: arlington.html local guide + 3 FAQs (FAQPage synced); new blog-gate-automate-manual-gate.html (Article+FAQPage; card in blog-gate, links from gate-installation + HOA blog, sitemap); gate-repair-dallas.html 4 FAQs + FAQPage. HTML/JSON-LD parse and links resolve.
 - Backlog replaced (see above). Judge ranking effect of changes from ~Jan 3.
+
+## 2026-12-27 (Sun, daily run: health check + week summary)
+- Health check: 76/76 indexable pages pass (h1, title, meta, canonical, og, JSON-LD parses, alt on visible images, links/images resolve, in sitemap). Hidden 1x1 tracking pixel imgs (display:none) are intentionally excluded. robots.txt + sitemap OK. No site edits in this run.
+- Rankings (standard): garage door repair Allen TX; gate repair Mesquite TX. Site NOT seen in either. Allen: Angi, HomeAdvisor, BBB, HomeGuide, a sites.google.com local page. Mesquite gates: Angi, BBB, Thumbtack, HomeAdvisor, a GBP listing.
+- Week summary (Dec 21-27): internal footer links to emergency page (10 files); new blogs (opener buying guide, manual gate automation); local sections + FAQs for garland, arlington; gate-repair + gate-repair-dallas FAQs; LocalBusiness schema enriched; GBP drafts batch 4 + GBP setup checklist; competitor intel W5. Still 0 ranking sightings; judge effect of changes from ~Jan 3.
+- Next (Mon): technical/CWV + internal linking; backlog: FL local sections, gate-repair FAQs on city pages.
