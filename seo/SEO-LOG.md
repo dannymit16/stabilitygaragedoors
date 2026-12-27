@@ -39,16 +39,16 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - New page emergency-garage-door-repair.html (sitemap, home footer, dfw page links).
 - Titles/meta rewritten on plano, frisco, mckinney, dallas, allen, arlington.
 
-## Priority backlog from competitor intel (updated 2026-12-20)
-1. Local section (zips, existing neighborhoods, symptom-to-service links) + 3 unique FAQs with FAQPage schema for garland (Wed), then arlington, plano, dallas; same structure as mckinney/richardson/carrollton, fresh text.
-2. Add 3-4 FAQs + FAQPage schema to the other 14 gate-repair-<city> pages (one or two per day; frisco.html done): won't close, HOA/community entrances, storm/surge, slow/noisy motor; vary wording per city.
-3. New blog: "Garage door opener buying guide: horsepower, belt vs chain vs screw, battery backup, Wi-Fi" (site-stated brands only, no prices); link from opener-repair and plano.html. Targets "opener installation Plano".
-4. New blog/section: "Can an old manual gate be automated?" and "gate installer gone out of business: who services it?" (Garage Tec FAQs); link from gate-installation and gate-motor-repair.
-5. Arlington page: apartment/multifamily gate repair + surge-damage FAQ; link to HOA gate blog.
-6. FL pages (orlando, kissimmee, apopka, sanford, winter-park): local section + 3 FAQs (humidity/rust, storms/hurricane prep, openers after outages).
+## Priority backlog from competitor intel (updated 2026-12-27)
+1. Add 3-4 FAQs + FAQPage schema to the remaining 13 gate-repair-<city> pages (dallas and frisco done): vary per city; topics: slide gate off track, leaning/sagging post, keypad/remote, storm damage, apartment/HOA, noisy/slow motor. Two pages per day.
+2. Local section (zips, existing neighborhoods, symptom-to-service links) + 3 unique FAQs with FAQPage for plano, then dallas, prosper, wylie, rowlett, sachse, murphy (Arlington done; copy structure, write fresh text).
+3. FL pages (orlando, kissimmee, apopka, sanford, winter-park): local section + 3 FAQs (humidity/rust, hurricane/storm prep, openers after outages). Kissimmee/Orlando SERPs are directories only.
+4. New blog: "Gate installer out of business: who services my gate?" (builder-installed operators, parts availability, what we can inspect) with Article + FAQPage; link from gate-motor-repair and gate-installation.
+5. New blog/section: "Slide gate came off its track: what to check and when to call" (Garage Tec FAQ), link from gate-repair and gate-repair-plano.
+6. Spring page depth: add to spring-repair.html a "how long does a spring job take / one vs two springs / safety" FAQ block (no prices; only site-stated facts) since Dallas spring SERP is long guides with 12 FAQs.
 7. Emergency page link in main nav/mobile menu on all pages (one batch).
-8. Add gate by-city "who we serve" HOA/apartment line to gate-repair-dallas, plano with link to blog-gate-hoa-community-gates.
-9. wylie, rowlett, sachse, murphy, prosper city pages: local section + FAQs (directory-dominated SERPs, easiest wins).
+8. Add an HOA/apartment line + link to blog-gate-hoa-community-gates and blog-gate-automate-manual-gate on gate-repair-plano, -mckinney, -allen.
+9. Title/meta A/B review of arlington, allen, garland city pages only after GSC shows impressions (Jan 3+): check queries and adjust.
 10. Remaining img alt/width/height on gallery.
 
 ## 2026-12-03 (local-authority W2)
@@ -260,3 +260,8 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Needs Danny: Request indexing on money pages in GSC (optional); Bing Places + Apple Business Connect.
 - Next (Sun): health check + weekly summary.
 - 2026-12-26 (later, Danny asked for max map-pack support): index.html LocalBusiness JSON-LD enriched (@id, url, email, logo, image, 20 service cities as City objects); sitemap lastmod. New seo/GBP-SETUP-CHECKLIST.md (full GBP checklist: categories, service areas, description, services, photos, posts, reviews, citations, do-nots). Waiting for Danny: GBP profile link + review link, address yes/no, approval to add "since 2017" to site.
+
+## 2026-12-27 (Sun, competitor intel W5)
+- Rankings (12 queries): site NOT seen in any (0/60 over 5 weeks). Arlington/Allen SERPs are contractor pages; Dallas gates = gate specialists (Garage Tec 14 FAQs); small cities = directories + pages.dev clones. Details in COMPETITOR-INTEL.md.
+- Shipped: arlington.html local guide + 3 FAQs (FAQPage synced); new blog-gate-automate-manual-gate.html (Article+FAQPage; card in blog-gate, links from gate-installation + HOA blog, sitemap); gate-repair-dallas.html 4 FAQs + FAQPage. HTML/JSON-LD parse and links resolve.
+- Backlog replaced (see above). Judge ranking effect of changes from ~Jan 3.

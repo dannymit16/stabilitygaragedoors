@@ -2,6 +2,7 @@
 Weekly file. Keep last 8 weeks + summary. Search tool returns ~10-16 unordered results, no exact positions, no map pack; "not seen" does not prove absence.
 
 ## Summary / what we learned
+- Week 5: 60 queries over 5 weeks, Stability still never seen (brand query returns Thumbtack Austin "Stability Garage Door" etc.). Arlington and Allen SERPs are contractor-site pages (Veteran, USTX, Supreme, Anytime, OGD) with 10-35 FAQs, neighborhoods/zips and often prices; Dallas gate SERP is gate-specialist domains (Garage Tec 14 FAQs, 4 Sure, Everlast, Shield). Murphy/Mesquite/Kissimmee/"garage door repair Dallas" = directories + pages.dev clones. Competitors still have almost no JSON-LD.
 - Week 4: 48 queries over 4 weeks, Stability still never seen in results, but Search Console is verified and sitemap submitted (12-19). Judge page-level changes from ~Jan 3. Garage Tec (garagetec.org) now appears across 3+ city/gate queries; gate-by-city FAQ depth is our best differentiator (competitors have no schema).
 - Week 3: 36 queries over 3 weeks, Stability never seen (brand query returns unrelated sites). Gate niche is low competition (directories + listings). Garage Tec (garagetec.org) is the closest door+gate competitor to watch.
 - Week 2: still not seen in 12 more queries (24 total, 0 seen). Small-city queries are dominated by directories and lead-gen clones, so a strong city page should be able to break in. Week-1 changes (FAQ/schema, emergency page, city titles) are too recent (days) to show movement; re-check in ~3 weeks.
@@ -9,6 +10,50 @@ Weekly file. Keep last 8 weeks + summary. Search tool returns ~10-16 unordered r
 - Note: garagedoorsjd.com (J.D Garage Door) is a South Florida (Broward/Palm Beach) company, not DFW. It is not a DFW competitor. Its site has no FAQ, blog, city pages or schema, so it is a weak benchmark.
 - Real DFW pattern: city/service pages from Plano Overhead Door (planooverhead.com), Precision Door (precisiondoor.net), repairgaragedoors.com, Veteran Garage Door, DFW Affordable Garage Door, Garage Tec, Welborn, Suburban, plus Angi/HomeAdvisor/Yelp/BBB directories.
 - Gate queries (Dallas, Frisco) are won by gate-specialist domains (shieldgaterepair, automaticgaterepairdallas, gaterepairdallas, metrogaterepairdallas, 4suregates, jjgates), plus mrhandyman and directories. Gate niche looks less competitive; Stability has 15 gate-repair-city pages.
+
+## Week of 2026-12-27 (week 5)
+### Rankings seen (Stability seen: no, in all 12; tool gives no positions or map pack)
+| query | top results seen |
+|---|---|
+| garage door repair Arlington TX | veterangaragedoor, ustx-garagedoors, unclebobs, garagecowboy, premiergaragedoortx, cornerstone-garage-doors, homesteadgaragedoor, supremegaragedoortx, familychristiandoors, centurygaragedoorservice |
+| garage door repair Allen TX | supreme (Facebook), planooverhead, anytimegaragedoor, OGD, garagedoorrepairallentx .us/.com, ellisoverheaddoors, ustx-garagedoors, suburbangaragedoor, garagedoorallentx.com |
+| garage door spring replacement Dallas | veterangaragedoor, gorillagaragedoor, winstondoors, welborn, suburbangaragedoor, qualitygd, dfwaffordablegaragedoor, sapphiregaragedoorsrepair, garagedoorrepairdallasusa, metrogaragedoor |
+| electric gate repair Frisco TX | mapquest, yellowpages, electricgaterepairfrisco.info, gaterepairlocalservice, gaterepairdallas, friscoelectricgates, ntgaterepair, everlastgates, 4suregates |
+| gate repair Dallas TX | mrhandyman, shieldgaterepair, allgaterepairdallas, automaticgaterepairdallas, metrogaterepairdallas, gaterepairdallas, garagetec, everlastgates, 4suregates |
+| garage door repair Murphy TX | angi, planooverhead (6+ URLs), pages.dev clones (frisco/plano/garland), porch |
+| garage door repair Mesquite TX | homeadvisor, angi, GBP listing, yellowpages, homeguide, networx, precisiondoor |
+| emergency garage door repair DFW | homeadvisor, craigslist (x3), pages.dev lead-gen, ogd.com, thumbtack, planooverhead, bestcompany |
+| garage door repair Kissimmee FL | angi, thumbtack, bbb, homeadvisor, a1garage, precisiondoor, dgdoors |
+| automate manual driveway gate Dallas TX | everlast gates (GBP posts), angi, homeadvisor (no dedicated contractor pages) |
+| garage door repair Dallas TX | craigslist, angi, thumbtack, homeadvisor, homeguide, ogd.com |
+| stabilitygaragedoors.com | unrelated sites (Thumbtack Austin "Stability Garage Door") |
+Rotation next week: McKinney, Prosper, Rowlett, Sachse, Wylie, Carrollton; "garage door opener installation Plano"; "gate repair Plano TX"; "garage door repair Orlando FL"; "garage door repair Sanford FL"; "garage door cable repair Dallas"; "HOA gate repair Dallas".
+
+### Competitor findings (fetched: veterangaragedoor Arlington, garagetec Dallas gates, winstondoors Dallas springs)
+- Veteran Garage Door Arlington: ~1,200 body words, 10 FAQs (cost, service-call fee, door won't open, same-day, spring, commercial, LiftMaster, safe with broken spring, maintenance, repair vs replace), Arlington neighborhoods + zip lists, price table and "no trip charge" (we cannot copy prices/offers), no JSON-LD, empty "opener installation" heading. Also ranks #1-ish for Dallas spring query.
+- Garage Tec Dallas gates: ~2,000 body words, 14 FAQs (automate a manual gate, slide gate off track, weld hinges, leaning post, HOA/apartments, parts, Spanish), swing/slide/cantilever/barrier arm, operator brands, AFA/IDA/BBB/Thumbtack badges, $80 service call waived on repair, financing, real job photos/video, 134 cities, no JSON-LD.
+- Winston Doors Dallas springs: ~3,000 words, 12 FAQs, price tables, warranty ranges, self-reported stats, inconsistent facts (CPSC figures, Houston/Austin leftovers), no JSON-LD. Quality gap: accurate, consistent content can beat it.
+- Changed since last week: cannot diff; Veteran Garage Door now appears for Arlington and Dallas springs (was FL-only in our wk1 note: it is a different "Veteran" from J.D); gate-specialist domains unchanged.
+
+### Gaps vs Stability
+1. Arlington city page had only 3 FAQs and no local section (fixed). Remaining template-like: plano, dallas, prosper, wylie, rowlett, sachse, murphy.
+2. "Automate a manual gate" / defunct-installer content: Garage Tec FAQ, nobody has a guide (fixed, new blog).
+3. gate-repair-dallas had no FAQ at all while Garage Tec has 14 (fixed with 4 + FAQPage). 13 other gate-repair-<city> pages still lack FAQs.
+4. Trust/proof: AFA/IDA/BBB badges, real job photos, financing, price tables: we cannot invent; real photos and Google review embeds would help (needs Danny).
+5. Spanish-language service is a Garage Tec differentiator; do not claim.
+6. Strengths: FAQPage JSON-LD (nobody else), door+gate on every city page, 25+ guides, consistent facts.
+
+### What we learned / what worked
+- Still 0/60 seen. GSC verified 12-18, sitemap submitted 12-19: first realistic read on page-level changes is ~Jan 3-10. Do not judge before then.
+- Arlington SERP is genuine contractor pages (not directories), so Arlington is a good test page for depth + FAQ; track it first.
+- Last week's gate-city FAQ (frisco) and city local sections (richardson, carrollton) not yet visible in results; no movement measurable.
+
+### Hypotheses
+1. A manual-gate automation guide can rank for low-competition informational gate queries (only Google Business posts and directories seen).
+2. gate-by-city FAQs + FAQPage schema win rich results because gate specialists use no schema.
+
+### Actions shipped this week (check next week)
+arlington.html: local guide section + 3 FAQs (FAQPage synced, now 6 Qs); new blog-gate-automate-manual-gate.html (Article + FAQPage, linked from blog-gate, gate-installation, HOA blog, sitemap); gate-repair-dallas.html: 4 FAQs + FAQPage schema.
 
 ## Week of 2026-12-20 (week 4)
 ### Rankings seen (Stability seen: no, in all 12; no positions or map pack from the tool; site: query returned unrelated sites, brand query returned Thumbtack Austin "Stability Garage Door" listing)
