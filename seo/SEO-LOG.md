@@ -271,3 +271,10 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Rankings (standard): garage door repair Allen TX; gate repair Mesquite TX. Site NOT seen in either. Allen: Angi, HomeAdvisor, BBB, HomeGuide, a sites.google.com local page. Mesquite gates: Angi, BBB, Thumbtack, HomeAdvisor, a GBP listing.
 - Week summary (Dec 21-27): internal footer links to emergency page (10 files); new blogs (opener buying guide, manual gate automation); local sections + FAQs for garland, arlington; gate-repair + gate-repair-dallas FAQs; LocalBusiness schema enriched; GBP drafts batch 4 + GBP setup checklist; competitor intel W5. Still 0 ranking sightings; judge effect of changes from ~Jan 3.
 - Next (Mon): technical/CWV + internal linking; backlog: FL local sections, gate-repair FAQs on city pages.
+
+## 2026-12-28 (Mon, technical/CWV + internal linking)
+- Health check: 75/76 indexable pages pass (only gallery: empty lightbox placeholder img, known false positive). Links/images/JSON-LD/sitemap/robots OK.
+- Internal linking: 5 blogs got extra Related Help links (gate-types-explained, gate-maintenance-tips, why-garage-door-so-loud, broken-spring-signs, wont-close) pointing to the weakest posts (manual gate automation, maintenance checklist, torsion vs extension). Lowest inbound now 6-7 (was 5-6).
+- CWV: no change since 12-21 (no new heavy images in indexable pages).
+- Rankings (standard): garage door repair Frisco TX; gate repair McKinney TX; garage door repair Orlando FL. Site NOT seen in any. Frisco: Thumbtack, Angi, HomeAdvisor, HomeGuide, Precision Door. McKinney gates: Angi, BBB, Thumbtack, MapQuest, a GBP listing. Orlando: Angi, HomeAdvisor, Thumbtack, HomeGuide, ogd.com, dgdoors, garagedoorsfl, a1garage.
+- Backlog: FL local sections, gate-repair FAQs on city pages. Next (Tue): new blog (backlog item 4 or 5: gate installer out of business / slide gate off track).
