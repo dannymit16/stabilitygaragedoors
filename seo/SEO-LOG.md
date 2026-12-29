@@ -278,3 +278,9 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - CWV: no change since 12-21 (no new heavy images in indexable pages).
 - Rankings (standard): garage door repair Frisco TX; gate repair McKinney TX; garage door repair Orlando FL. Site NOT seen in any. Frisco: Thumbtack, Angi, HomeAdvisor, HomeGuide, Precision Door. McKinney gates: Angi, BBB, Thumbtack, MapQuest, a GBP listing. Orlando: Angi, HomeAdvisor, Thumbtack, HomeGuide, ogd.com, dgdoors, garagedoorsfl, a1garage.
 - Backlog: FL local sections, gate-repair FAQs on city pages. Next (Tue): new blog (backlog item 4 or 5: gate installer out of business / slide gate off track).
+
+## 2026-12-29 (Tue, new blog)
+- Health check: 76/78 flagged-free by script (77 indexable incl. new post; only known/intentional: gallery lightbox placeholder img, academy not in sitemap on purpose). New post passes all checks (title 55, meta 150, canonical, og, Article + FAQPage JSON-LD, links/images resolve).
+- Published blog-gate-slide-gate-off-track.html (~960 words): safety first, signs, causes, safe checks, what repair involves, prevention; 5 FAQs + Article + FAQPage JSON-LD; no prices or new claims. Card added to blog-gate.html, sitemap entry, inbound links from blog-gate-not-closing-fully, blog-gate-wont-open-troubleshooting, blog-gate-maintenance-tips, blog-gate-types-explained.
+- Rankings (standard): garage door repair Prosper TX; sliding gate off track repair Dallas TX; garage door repair Kissimmee FL. Site NOT seen in any. Prosper: Angi, HomeAdvisor, Networx, pages.dev clones, planooverhead. Dallas slide gate: Thumbtack, Everlast Gates GBP, Angi, HomeAdvisor, mrhandyman. Kissimmee: Angi, Thumbtack, BBB, HomeAdvisor, a1garage, dgdoors, precisiondoor.
+- Backlog: FL local sections, gate-repair FAQs on city pages (13 left), blog "gate installer out of business". Next (Wed): strengthen a city page (plano or a FL page).
