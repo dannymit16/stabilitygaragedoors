@@ -225,3 +225,33 @@ Skip: paid-link packages, link farms, PBNs.
 ### 4. Status board changes
 Added chamber dues info (Richardson, Frisco). Everything else open: Bing, Apple, Yelp, BBB, Facebook, Nextdoor, chamber join, Thumbtack ownership.
 Next week (W2 cycle): GBP content refresh (New Year / winter-storm posts, new Q&A).
+
+---
+## WEEK OF 2026-12-31 (W6 = W2 cycle: GBP content + NAP re-check)
+**Top task:** Open the Google Business Profile today and publish the New Year post below (with one real job photo), then paste the 5 new Q&A. 10 minutes, free. (Bing Places + Apple Business Connect are still open since 12-02: do them right after.)
+
+### 1. NAP re-check (no change, 6th week; 2026-12-31)
+Search for exact name + phone (945) 360-1274 returns only the same 2 Thumbtack pages (Dallas "Stability Garage Doors", inactive/deleted; Austin "Stability Garage Door") plus unrelated sites. No Yelp, BBB, Angi/HomeAdvisor, Facebook, Nextdoor, Bing, Apple, Foursquare, Yellow Pages, Manta, MapQuest listing seen (absence in search is not proof). No mismatch found. Open: Danny to say if either Thumbtack page is his. "Since 2017" still not on the site.
+Seasonal context (search, 2026-12-31): North Texas had a severe winter storm in Jan 2026 (Fox 4, NBC DFW: extreme cold, snow/sleet, outages). A good reason to mention freeze and power-outage prep in January posts. No confirmed forecast event for Jan 2027 was found; do not claim one.
+
+### 2. Two GBP posts (English, paste as-is; add a real job photo)
+**Post A (Update, New Year, Plano/Frisco/Allen):** "Start 2027 with a garage door that works. Winter cold can stiffen springs and make openers struggle. A quick tune-up (10-point inspection, lubrication and safety check) catches problems before they leave you stuck. Stability Garage Doors serves Plano, Frisco, Allen and nearby DFW cities. Mention this post when you call: (945) 360-1274." CTA: Call now. Photo: plano-garage-door-tune-up.jpg. (Site says "$69 Tune-Up Special" on maintenance.html; if you want the price in the post, use "$69 tune-up special" exactly as on the site and keep it until the site changes.)
+**Post B (Offer, spring replacement, Dallas/Richardson/Garland):** "Broken spring in Dallas, Richardson or Garland? Do not try to lift the door. Stability Garage Doors offers 15% off spring replacement (see stabilitygaragedoors.com/spring-repair.html). Free estimates, 24/7 emergency availability. Call (945) 360-1274." CTA: Call now. Photo: richardson-spring-replacement.jpg. (15% offer is on the site; keep wording in sync with that page.)
+
+### 3. Five new Q&A (real questions only; answer as owner)
+1. Is it safe to open my garage door with a broken spring? - No. Do not force it or lift it by hand. Call (945) 360-1274 and we will inspect it.
+2. My opener stopped after a power outage. What should I check? - Check the outlet or breaker, the safety sensors and the wall button lock. If it still does not respond, call us.
+3. Do you service electric gates as well as garage doors? - Yes: gate repair, motor repair, opener repair and gate installation. New customers get 10% off electric gate repair.
+4. Do you offer free estimates? - Yes, free estimates; same-day appointments may be available, call to confirm.
+5. What areas do you serve? - Texas: Allen, Arlington, Carrollton, Dallas, Frisco, Garland, McKinney, Mesquite, Murphy, Plano, Prosper, Richardson, Rowlett, Sachse, Wylie. Florida: Apopka, Kissimmee, Orlando, Sanford, Winter Park.
+
+### 4. Service descriptions (<=300 chars)
+Garage Door Spring Replacement: "Broken torsion or extension spring replacement. Free estimates, 24/7 emergency availability across DFW. 15% off spring replacement per our website." | Garage Door Tune-Up: "10-point inspection, lubrication and safety check to catch wear before it fails." | Electric Gate Repair: "Gate motor, opener and keypad repair. New customers get 10% off electric gate repair." | Opener Repair: "LiftMaster and Chamberlain openers, including Wi-Fi models. Same-day appointments may be available."
+
+### 5. Photo ideas (real jobs only, city in file name, 3-5 per week)
+frisco-torsion-spring-replacement.jpg | allen-opener-sensor-alignment.jpg | garland-garage-door-cable-repair.jpg | mckinney-electric-gate-motor.jpg | orlando-fl-garage-door-tune-up.jpg. Add location only if the job really took place there; no customer faces/house numbers.
+
+### 6. Reviews routine (unchanged; see W5). Add to the Monday review reply habit: mention the city and service naturally. Never offer incentives.
+
+### 7. Status board changes: none. Still open: Bing, Apple, Yelp, BBB, Facebook, Nextdoor, chamber email (Frisco/Richardson), Thumbtack ownership.
+Next week (W3 cycle): PR/seasonal (January freeze prep, spring storm season hooks).
