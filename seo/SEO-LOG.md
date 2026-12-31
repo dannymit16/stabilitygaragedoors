@@ -293,3 +293,9 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 
 ## 2026-12-31 (Thu, local-authority W6)
 - LOCAL-AUTHORITY.md: NAP re-check (no change, only 2 Thumbtack pages), 2 GBP posts (New Year tune-up; 15% spring offer, both site-stated), 5 Q&A, service descriptions, photo ideas. Top task: publish New Year GBP post; Bing Places + Apple Business Connect still open since 12-02.
+
+## 2026-12-31 (Thu, service page depth, daily run)
+- Health check: 75/77 flagged-free (known only: academy not in sitemap/no JSON-LD by design; gallery lightbox placeholder). Links/images/JSON-LD/sitemap/robots OK.
+- spring-repair.html: +3 FAQs (what happens during a visit; door stuck closed with broken spring; do you serve my city) with links to cable-repair, off-track-repair, emergency page, 6 city pages, DFW page; FAQPage JSON-LD synced (9 Qs). No prices/new claims. Sitemap lastmod updated.
+- Rankings (standard): garage spring replacement Frisco TX; garage door repair Plano TX; electric gate repair Arlington TX. Site NOT seen in any. Frisco: HomeAdvisor, pages.dev clones, planooverhead, HomeBlue, Thumbtack. Plano: Angi, HomeAdvisor, HomeGuide, Precision Door, planooverhead. Arlington gates: Angi, BBB, HomeGuide, 4 Sure Gates (MapQuest).
+- Backlog: FL local sections (apopka, kissimmee, sanford, winter-park), gate-repair FAQs on city pages (13). Next (Fri): internal linking + competitor gap.
