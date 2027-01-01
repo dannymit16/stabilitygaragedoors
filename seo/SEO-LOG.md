@@ -299,3 +299,11 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - spring-repair.html: +3 FAQs (what happens during a visit; door stuck closed with broken spring; do you serve my city) with links to cable-repair, off-track-repair, emergency page, 6 city pages, DFW page; FAQPage JSON-LD synced (9 Qs). No prices/new claims. Sitemap lastmod updated.
 - Rankings (standard): garage spring replacement Frisco TX; garage door repair Plano TX; electric gate repair Arlington TX. Site NOT seen in any. Frisco: HomeAdvisor, pages.dev clones, planooverhead, HomeBlue, Thumbtack. Plano: Angi, HomeAdvisor, HomeGuide, Precision Door, planooverhead. Arlington gates: Angi, BBB, HomeGuide, 4 Sure Gates (MapQuest).
 - Backlog: FL local sections (apopka, kissimmee, sanford, winter-park), gate-repair FAQs on city pages (13). Next (Fri): internal linking + competitor gap.
+
+## 2027-01-01 (Fri, internal linking + gate-repair FAQs)
+- Health check: 75/77 flagged-free (known only: academy not in sitemap/no JSON-LD by design; gallery lightbox placeholder). Links/images/JSON-LD/sitemap/robots OK. Min inbound links now 5 (slide-gate blog); no orphans.
+- gate-repair-plano, -mckinney, -allen, -richardson: new FAQ section (3 unique Qs each, 2-3 internal links to blogs/service pages) + FAQPage JSON-LD; no prices/new claims. Sitemap lastmod updated.
+- Rankings (standard): gate repair Frisco TX; garage door repair Carrollton TX; garage door repair Kissimmee FL. Site NOT seen in any. Frisco gates: mrhandyman, Thumbtack, BBB, HomeAdvisor, Angi. Carrollton: Angi, HomeAdvisor, Clopay dealer, HomeGuide, BBB, sites.google.com page. Kissimmee: Angi, Thumbtack, BBB, a1garage, precisiondoor, dgdoors.
+- Gap: results are directories; depth + reviews + GBP remain the levers.
+- Backlog: gate-repair FAQs on 9 remaining city pages (arlington, carrollton, garland, mesquite, murphy, prosper, rowlett, sachse, wylie), FL local sections (apopka, kissimmee, sanford, winter-park).
+- Next (Sat): GBP drafts.
