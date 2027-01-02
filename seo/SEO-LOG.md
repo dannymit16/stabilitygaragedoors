@@ -307,3 +307,9 @@ Citations ideas for Danny (do not submit): Yelp, BBB, Angi, HomeAdvisor, Thumbta
 - Gap: results are directories; depth + reviews + GBP remain the levers.
 - Backlog: gate-repair FAQs on 9 remaining city pages (arlington, carrollton, garland, mesquite, murphy, prosper, rowlett, sachse, wylie), FL local sections (apopka, kissimmee, sanford, winter-park).
 - Next (Sat): GBP drafts.
+
+## 2027-01-02 (Sat, GBP support)
+- Health check: 77/77 indexable pages pass (book.html and schedule.html are app pages, noindex by design; sitemap + robots OK). No site edits today.
+- seo/GBP-DRAFTS.md: batch 5 added (2 posts, 3 Q&As, 3 review-response templates), site-stated facts only.
+- Rankings (standard): garage door repair Mesquite TX; gate repair Arlington TX; garage door repair Apopka FL. Site NOT seen in any. Mesquite: HomeAdvisor, Angi, HomeGuide, yellowpages, precisiondoor, networx. Arlington gates: Angi, BBB, HomeGuide, Thumbtack, HomeAdvisor. Apopka: Thumbtack, Angi, HomeAdvisor, BBB, dgdoors, a1garage, precisiondoor.
+- Backlog: gate-repair FAQs on 9 city pages, FL local sections (apopka, kissimmee, sanford, winter-park). Next (Sun): health check + weekly summary.

@@ -88,3 +88,26 @@ Button: Learn more -> https://stabilitygaragedoors.com/automatic-gate-opener.htm
 ## More review replies
 - Off-track/cable job: "Thank you, [Name]! Glad your door in [City] is back on track and working safely. Call us anytime at (945) 360-1274."
 - Repeat customer: "Thanks again, [Name], for trusting us once more. We're here whenever you need us at (945) 360-1274."
+
+---
+# GBP drafts batch 5 — 2027-01-02 (ready to paste)
+Same rule: only site-stated facts. Add a real job photo to each post. Phone: (945) 360-1274.
+
+## 2 new posts
+**Post 9 (Update, cold snap / winter)**
+Cold mornings can make a garage door noisy, slow or stuck. If yours struggles this winter, don't force it. Stability Garage Doors offers free estimates, licensed & insured service and 24/7 emergency help in Dallas-Fort Worth and Orlando. Call (945) 360-1274 or read https://stabilitygaragedoors.com/blog-garage-door-cold-weather.html
+Button: Learn more -> https://stabilitygaragedoors.com/blog-garage-door-cold-weather.html
+
+**Post 10 (Update, gate repair)**
+Gate stuck, grinding or not closing all the way? We repair electric and automatic gates, gate motors and openers in Dallas-Fort Worth. Free estimates, licensed & insured. Call (945) 360-1274 or see https://stabilitygaragedoors.com/gate-repair.html
+Button: Call now
+
+## 3 more Q&As
+1. **My garage door won't close all the way. What should I do?** Check that nothing blocks the sensors, and don't force the door. If it still reverses or stops, call (945) 360-1274 for a free estimate. Guide: https://stabilitygaragedoors.com/blog-garage-door-wont-close.html
+2. **My sliding gate came off its track. Can you help?** Yes. Please don't push it by force. Call (945) 360-1274. Guide: https://stabilitygaragedoors.com/blog-gate-slide-gate-off-track.html
+3. **Do you repair electric gate motors?** Yes. Details: https://stabilitygaragedoors.com/gate-motor-repair.html or call (945) 360-1274.
+
+## Review-response templates (new)
+- 5-star, gate job: "Thank you, [Name]! Glad your gate in [City] is opening and closing smoothly again. Call us anytime at (945) 360-1274."
+- 5-star, emergency visit: "Thanks, [Name]! We're glad we could help quickly. We're here 24/7 at (945) 360-1274."
+- Critical review (keep calm, take it offline): "Thank you for the feedback, [Name]. We're sorry this wasn't the experience you expected. Please call us at (945) 360-1274 so we can make it right."
